@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BharatSearch | Technical Evaluation</title>
+    <link rel="stylesheet" href="evaluation.css">
+</head>
+<body>
+
+<header>
+    <div class="container header-content">
+        <div>
+            <h1>🌾 Kisan Mitra — BharatSearch</h1>
+            <p>BharatGen Embeddathon | Technical Evaluation</p>
+        </div>
+        <a class="nav-button" href="/app/">Farmer Application</a>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <span class="tag">BHARATGEN PARAM 2 EMBEDDING</span>
+        <h2>Multilingual Agricultural Semantic Search</h2>
+        <p>
+            Making rice crop knowledge accessible through
+            Indian-language symptom search and visual references.
+        </p>
+        <p id="status">Loading evaluation reports...</p>
+    </section>
+
+    <section>
+        <h2>System Overview</h2>
+        <div id="system-metrics" class="metric-grid"></div>
+    </section>
+
+    <section>
+        <h2>Retrieval Performance</h2>
+        <p class="muted">
+            Fresh benchmark: 64 synthetic queries,
+            including 44 relevant and 20 out-of-scope queries.
+        </p>
+        <div id="performance-metrics" class="metric-grid"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Retrieval Architecture</h2>
+
+        <div class="architecture">
+            <div class="node">Multilingual Text / Visual Selection</div>
+            <div class="arrow">↓</div>
+            <div class="node">Deterministic Domain Guard</div>
+            <div class="arrow">↓</div>
+            <div class="node primary">
+                Param 2 Embedding — 2048 Dimensions
+            </div>
+            <div class="arrow">↓</div>
+
+            <div id="index-nodes" class="index-grid"></div>
+
+            <div class="arrow">↓</div>
+            <div class="node">Weighted Reciprocal Rank Fusion</div>
+            <div class="arrow">↓</div>
+            <div class="node">Relevance Filtering</div>
+            <div class="arrow">↓</div>
+            <div class="node primary">
+                Top-3 Agricultural Knowledge Results
+            </div>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>V1 vs V2 — Retrieval Comparison</h2>
+        <div class="legend">
+            <span class="legend-v1">V1 Dual Index</span>
+            <span class="legend-v2">V2 Triple Index</span>
+        </div>
+        <div id="comparison"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Multilingual Evaluation</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Language</th>
+                        <th>Hit@1</th>
+                        <th>Recall@3</th>
+                        <th>MRR@3</th>
+                    </tr>
+                </thead>
+                <tbody id="language-table"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Domain Guard Analysis</h2>
+        <p class="muted">
+            Post-hoc evaluation on the same 64-query benchmark.
+        </p>
+        <div id="guard-comparison"></div>
+        <div id="guard-categories"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Search Latency</h2>
+        <div id="latency-metrics" class="metric-grid"></div>
+        <p class="muted">
+            Local retrieval excludes embedding API latency.
+            End-to-end benchmark estimates include the shared
+            query embedding request.
+        </p>
+    </section>
+
+    <section class="panel">
+        <h2>Condition-wise Performance</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Condition</th>
+                        <th>Hit@1</th>
+                        <th>Recall@3</th>
+                        <th>MRR@3</th>
+                    </tr>
+                </thead>
+                <tbody id="condition-table"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Model Usage</h2>
+        <ul class="compliance">
+            <li>Only BharatGen Param 2 Embedding</li>
+            <li>No generative LLM in the application</li>
+            <li>No additional embedding models</li>
+            <li>No neural reranking models</li>
+            <li>Deterministic NumPy similarity search</li>
+            <li>Weighted reciprocal rank fusion</li>
+            <li>Static multilingual knowledge content</li>
+            <li>Zero embedding calls for domain-blocked queries</li>
+        </ul>
+    </section>
+
+    <section class="panel limitations">
+        <h2>Limitations and Responsible Use</h2>
+        <ul>
+            <li>Currently limited to rice crop conditions.</li>
+            <li>Benchmark queries are synthetic.</li>
+            <li>Independent agricultural expert review is pending.</li>
+            <li>Domain guard results are post-hoc, not independent validation.</li>
+            <li>Similarity scores are not disease probabilities.</li>
+            <li>Visual references are not AI image diagnosis.</li>
+            <li>Results are informational, not confirmed diagnoses.</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    Kisan Mitra — BharatSearch |
+    BharatGen Embeddathon
+</footer>
+
+<script src="evaluation.js"></script>
+
+</body>
+</html>

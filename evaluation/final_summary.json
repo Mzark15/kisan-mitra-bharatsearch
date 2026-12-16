@@ -1,0 +1,882 @@
+{
+  "timestamp": "2026-12-16T17:30:18.030493+00:00",
+  "model": "param2-embedding",
+  "benchmark": "fresh_final_v1",
+  "dataset_type": "synthetic_expert_review_pending",
+  "successful_uncached_embeddings": 64,
+  "cache_hits": 0,
+  "elapsed_seconds": 172.31,
+  "configuration": {
+    "v1": {
+      "weights": [
+        0.3,
+        0.7
+      ],
+      "threshold": 0.55,
+      "vectors": 55
+    },
+    "v2": {
+      "weights": [
+        0.1,
+        0.3,
+        0.6
+      ],
+      "threshold": 0.6,
+      "vectors": 143
+    }
+  },
+  "methods": {
+    "v1": {
+      "overall": {
+        "queries": 64,
+        "relevant": 44,
+        "irrelevant": 20,
+        "errors": 0,
+        "hit_at_1": 0.7045454545454546,
+        "recall_at_3": 0.9090909090909091,
+        "mrr_at_3": 0.7992424242424242,
+        "rejection_accuracy": 0.3,
+        "false_rejection_rate": 0.0,
+        "local_retrieval_latency": {
+          "mean_ms": 0.44,
+          "median_ms": 0.31,
+          "p95_ms": 0.99
+        },
+        "live_total_latency": {
+          "mean_ms": 2690.41,
+          "median_ms": 1659.94,
+          "p95_ms": 8807.01
+        },
+        "live_latency_samples": 64
+      },
+      "by_language": {
+        "en": {
+          "queries": 16,
+          "relevant": 11,
+          "irrelevant": 5,
+          "errors": 0,
+          "hit_at_1": 0.8181818181818182,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.893939393939394,
+          "rejection_accuracy": 0.4,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.5,
+            "median_ms": 0.38,
+            "p95_ms": 0.93
+          },
+          "live_total_latency": {
+            "mean_ms": 1538.85,
+            "median_ms": 1633.58,
+            "p95_ms": 2640.66
+          },
+          "live_latency_samples": 16
+        },
+        "hi": {
+          "queries": 16,
+          "relevant": 11,
+          "irrelevant": 5,
+          "errors": 0,
+          "hit_at_1": 0.6363636363636364,
+          "recall_at_3": 0.9090909090909091,
+          "mrr_at_3": 0.7727272727272727,
+          "rejection_accuracy": 0.4,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.43,
+            "median_ms": 0.29,
+            "p95_ms": 0.9
+          },
+          "live_total_latency": {
+            "mean_ms": 2262.41,
+            "median_ms": 1707.89,
+            "p95_ms": 6130.6
+          },
+          "live_latency_samples": 16
+        },
+        "mr": {
+          "queries": 16,
+          "relevant": 11,
+          "irrelevant": 5,
+          "errors": 0,
+          "hit_at_1": 0.7272727272727273,
+          "recall_at_3": 0.9090909090909091,
+          "mrr_at_3": 0.8030303030303029,
+          "rejection_accuracy": 0.2,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.39,
+            "median_ms": 0.31,
+            "p95_ms": 0.85
+          },
+          "live_total_latency": {
+            "mean_ms": 4819.47,
+            "median_ms": 1589.59,
+            "p95_ms": 21937.09
+          },
+          "live_latency_samples": 16
+        },
+        "ta": {
+          "queries": 16,
+          "relevant": 11,
+          "irrelevant": 5,
+          "errors": 0,
+          "hit_at_1": 0.6363636363636364,
+          "recall_at_3": 0.8181818181818182,
+          "mrr_at_3": 0.7272727272727273,
+          "rejection_accuracy": 0.2,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.44,
+            "median_ms": 0.26,
+            "p95_ms": 1.06
+          },
+          "live_total_latency": {
+            "mean_ms": 2140.91,
+            "median_ms": 1680.06,
+            "p95_ms": 5167.16
+          },
+          "live_latency_samples": 16
+        }
+      },
+      "by_negative_category": {
+        "unrelated": {
+          "queries": 4,
+          "relevant": 0,
+          "irrelevant": 4,
+          "errors": 0,
+          "hit_at_1": null,
+          "recall_at_3": null,
+          "mrr_at_3": null,
+          "rejection_accuracy": 1.0,
+          "false_rejection_rate": null,
+          "local_retrieval_latency": {
+            "mean_ms": 0.28,
+            "median_ms": 0.24,
+            "p95_ms": 0.39
+          },
+          "live_total_latency": {
+            "mean_ms": 1116.95,
+            "median_ms": 1042.43,
+            "p95_ms": 2000.34
+          },
+          "live_latency_samples": 4
+        },
+        "other_crop": {
+          "queries": 8,
+          "relevant": 0,
+          "irrelevant": 8,
+          "errors": 0,
+          "hit_at_1": null,
+          "recall_at_3": null,
+          "mrr_at_3": null,
+          "rejection_accuracy": 0.0,
+          "false_rejection_rate": null,
+          "local_retrieval_latency": {
+            "mean_ms": 0.32,
+            "median_ms": 0.29,
+            "p95_ms": 0.48
+          },
+          "live_total_latency": {
+            "mean_ms": 2232.74,
+            "median_ms": 1871.65,
+            "p95_ms": 4093.36
+          },
+          "live_latency_samples": 8
+        },
+        "unsupported_rice": {
+          "queries": 8,
+          "relevant": 0,
+          "irrelevant": 8,
+          "errors": 0,
+          "hit_at_1": null,
+          "recall_at_3": null,
+          "mrr_at_3": null,
+          "rejection_accuracy": 0.25,
+          "false_rejection_rate": null,
+          "local_retrieval_latency": {
+            "mean_ms": 0.36,
+            "median_ms": 0.36,
+            "p95_ms": 0.5
+          },
+          "live_total_latency": {
+            "mean_ms": 1291.64,
+            "median_ms": 1584.2,
+            "p95_ms": 1730.05
+          },
+          "live_latency_samples": 8
+        }
+      },
+      "by_condition": {
+        "D001": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.5,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.75,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.93,
+            "median_ms": 0.87,
+            "p95_ms": 1.16
+          },
+          "live_total_latency": {
+            "mean_ms": 1558.04,
+            "median_ms": 1629.35,
+            "p95_ms": 1659.74
+          },
+          "live_latency_samples": 4
+        },
+        "D002": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.5,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.75,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.3,
+            "median_ms": 0.29,
+            "p95_ms": 0.38
+          },
+          "live_total_latency": {
+            "mean_ms": 1991.61,
+            "median_ms": 1666.72,
+            "p95_ms": 3067.87
+          },
+          "live_latency_samples": 4
+        },
+        "D003": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.4,
+            "median_ms": 0.24,
+            "p95_ms": 0.8
+          },
+          "live_total_latency": {
+            "mean_ms": 5730.8,
+            "median_ms": 2750.58,
+            "p95_ms": 15491.85
+          },
+          "live_latency_samples": 4
+        },
+        "D004": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.49,
+            "median_ms": 0.37,
+            "p95_ms": 0.83
+          },
+          "live_total_latency": {
+            "mean_ms": 1429.98,
+            "median_ms": 1499.53,
+            "p95_ms": 2115.27
+          },
+          "live_latency_samples": 4
+        },
+        "D005": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.41,
+            "median_ms": 0.27,
+            "p95_ms": 0.78
+          },
+          "live_total_latency": {
+            "mean_ms": 2212.31,
+            "median_ms": 2371.61,
+            "p95_ms": 3007.34
+          },
+          "live_latency_samples": 4
+        },
+        "D006": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.47,
+            "median_ms": 0.26,
+            "p95_ms": 1.0
+          },
+          "live_total_latency": {
+            "mean_ms": 10089.53,
+            "median_ms": 1735.53,
+            "p95_ms": 30634.08
+          },
+          "live_latency_samples": 4
+        },
+        "D007": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.4583333333333333,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.7,
+            "median_ms": 0.8,
+            "p95_ms": 0.88
+          },
+          "live_total_latency": {
+            "mean_ms": 3710.48,
+            "median_ms": 1559.69,
+            "p95_ms": 10026.74
+          },
+          "live_latency_samples": 4
+        },
+        "D008": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.75,
+          "recall_at_3": 0.75,
+          "mrr_at_3": 0.75,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.35,
+            "median_ms": 0.36,
+            "p95_ms": 0.44
+          },
+          "live_total_latency": {
+            "mean_ms": 1729.97,
+            "median_ms": 1869.11,
+            "p95_ms": 2515.53
+          },
+          "live_latency_samples": 4
+        },
+        "D009": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.0,
+          "recall_at_3": 0.25,
+          "mrr_at_3": 0.08333333333333333,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.65,
+            "median_ms": 0.63,
+            "p95_ms": 1.04
+          },
+          "live_total_latency": {
+            "mean_ms": 3495.5,
+            "median_ms": 1840.26,
+            "p95_ms": 8329.77
+          },
+          "live_latency_samples": 4
+        },
+        "D010": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.43,
+            "median_ms": 0.25,
+            "p95_ms": 0.89
+          },
+          "live_total_latency": {
+            "mean_ms": 1649.38,
+            "median_ms": 1641.74,
+            "p95_ms": 1797.2
+          },
+          "live_latency_samples": 4
+        },
+        "D011": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.27,
+            "median_ms": 0.26,
+            "p95_ms": 0.3
+          },
+          "live_total_latency": {
+            "mean_ms": 1283.26,
+            "median_ms": 1611.7,
+            "p95_ms": 1720.73
+          },
+          "live_latency_samples": 4
+        }
+      }
+    },
+    "v2": {
+      "overall": {
+        "queries": 64,
+        "relevant": 44,
+        "irrelevant": 20,
+        "errors": 0,
+        "hit_at_1": 0.7272727272727273,
+        "recall_at_3": 0.9318181818181818,
+        "mrr_at_3": 0.8181818181818182,
+        "rejection_accuracy": 0.3,
+        "false_rejection_rate": 0.0,
+        "local_retrieval_latency": {
+          "mean_ms": 0.58,
+          "median_ms": 0.38,
+          "p95_ms": 1.44
+        },
+        "live_total_latency": {
+          "mean_ms": 2690.55,
+          "median_ms": 1660.25,
+          "p95_ms": 8807.06
+        },
+        "live_latency_samples": 64
+      },
+      "by_language": {
+        "en": {
+          "queries": 16,
+          "relevant": 11,
+          "irrelevant": 5,
+          "errors": 0,
+          "hit_at_1": 0.7272727272727273,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.8484848484848485,
+          "rejection_accuracy": 0.4,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.64,
+            "median_ms": 0.5,
+            "p95_ms": 1.34
+          },
+          "live_total_latency": {
+            "mean_ms": 1539.0,
+            "median_ms": 1633.7,
+            "p95_ms": 2640.78
+          },
+          "live_latency_samples": 16
+        },
+        "hi": {
+          "queries": 16,
+          "relevant": 11,
+          "irrelevant": 5,
+          "errors": 0,
+          "hit_at_1": 0.9090909090909091,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.9545454545454546,
+          "rejection_accuracy": 0.4,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.58,
+            "median_ms": 0.34,
+            "p95_ms": 1.39
+          },
+          "live_total_latency": {
+            "mean_ms": 2262.55,
+            "median_ms": 1707.98,
+            "p95_ms": 6130.85
+          },
+          "live_latency_samples": 16
+        },
+        "mr": {
+          "queries": 16,
+          "relevant": 11,
+          "irrelevant": 5,
+          "errors": 0,
+          "hit_at_1": 0.6363636363636364,
+          "recall_at_3": 0.9090909090909091,
+          "mrr_at_3": 0.7575757575757577,
+          "rejection_accuracy": 0.2,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.5,
+            "median_ms": 0.37,
+            "p95_ms": 1.1
+          },
+          "live_total_latency": {
+            "mean_ms": 4819.58,
+            "median_ms": 1589.66,
+            "p95_ms": 21937.13
+          },
+          "live_latency_samples": 16
+        },
+        "ta": {
+          "queries": 16,
+          "relevant": 11,
+          "irrelevant": 5,
+          "errors": 0,
+          "hit_at_1": 0.6363636363636364,
+          "recall_at_3": 0.8181818181818182,
+          "mrr_at_3": 0.712121212121212,
+          "rejection_accuracy": 0.2,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.6,
+            "median_ms": 0.34,
+            "p95_ms": 1.56
+          },
+          "live_total_latency": {
+            "mean_ms": 2141.07,
+            "median_ms": 1680.4,
+            "p95_ms": 5167.26
+          },
+          "live_latency_samples": 16
+        }
+      },
+      "by_negative_category": {
+        "unrelated": {
+          "queries": 4,
+          "relevant": 0,
+          "irrelevant": 4,
+          "errors": 0,
+          "hit_at_1": null,
+          "recall_at_3": null,
+          "mrr_at_3": null,
+          "rejection_accuracy": 1.0,
+          "false_rejection_rate": null,
+          "local_retrieval_latency": {
+            "mean_ms": 0.38,
+            "median_ms": 0.3,
+            "p95_ms": 0.59
+          },
+          "live_total_latency": {
+            "mean_ms": 1117.06,
+            "median_ms": 1042.57,
+            "p95_ms": 2000.42
+          },
+          "live_latency_samples": 4
+        },
+        "other_crop": {
+          "queries": 8,
+          "relevant": 0,
+          "irrelevant": 8,
+          "errors": 0,
+          "hit_at_1": null,
+          "recall_at_3": null,
+          "mrr_at_3": null,
+          "rejection_accuracy": 0.0,
+          "false_rejection_rate": null,
+          "local_retrieval_latency": {
+            "mean_ms": 0.42,
+            "median_ms": 0.4,
+            "p95_ms": 0.61
+          },
+          "live_total_latency": {
+            "mean_ms": 2232.85,
+            "median_ms": 1871.77,
+            "p95_ms": 4093.46
+          },
+          "live_latency_samples": 8
+        },
+        "unsupported_rice": {
+          "queries": 8,
+          "relevant": 0,
+          "irrelevant": 8,
+          "errors": 0,
+          "hit_at_1": null,
+          "recall_at_3": null,
+          "mrr_at_3": null,
+          "rejection_accuracy": 0.25,
+          "false_rejection_rate": null,
+          "local_retrieval_latency": {
+            "mean_ms": 0.45,
+            "median_ms": 0.45,
+            "p95_ms": 0.63
+          },
+          "live_total_latency": {
+            "mean_ms": 1291.72,
+            "median_ms": 1584.32,
+            "p95_ms": 1730.12
+          },
+          "live_latency_samples": 8
+        }
+      },
+      "by_condition": {
+        "D001": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.25,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.625,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 1.23,
+            "median_ms": 1.1,
+            "p95_ms": 1.66
+          },
+          "live_total_latency": {
+            "mean_ms": 1558.34,
+            "median_ms": 1629.53,
+            "p95_ms": 1660.24
+          },
+          "live_latency_samples": 4
+        },
+        "D002": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.38,
+            "median_ms": 0.36,
+            "p95_ms": 0.53
+          },
+          "live_total_latency": {
+            "mean_ms": 1991.7,
+            "median_ms": 1666.87,
+            "p95_ms": 3067.93
+          },
+          "live_latency_samples": 4
+        },
+        "D003": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.51,
+            "median_ms": 0.27,
+            "p95_ms": 1.07
+          },
+          "live_total_latency": {
+            "mean_ms": 5730.91,
+            "median_ms": 2750.76,
+            "p95_ms": 15491.93
+          },
+          "live_latency_samples": 4
+        },
+        "D004": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.75,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.875,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.66,
+            "median_ms": 0.49,
+            "p95_ms": 1.22
+          },
+          "live_total_latency": {
+            "mean_ms": 1430.15,
+            "median_ms": 1499.56,
+            "p95_ms": 2115.44
+          },
+          "live_latency_samples": 4
+        },
+        "D005": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.51,
+            "median_ms": 0.3,
+            "p95_ms": 1.04
+          },
+          "live_total_latency": {
+            "mean_ms": 2212.41,
+            "median_ms": 2371.77,
+            "p95_ms": 3007.41
+          },
+          "live_latency_samples": 4
+        },
+        "D006": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.75,
+          "recall_at_3": 0.75,
+          "mrr_at_3": 0.75,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.6,
+            "median_ms": 0.32,
+            "p95_ms": 1.29
+          },
+          "live_total_latency": {
+            "mean_ms": 10089.66,
+            "median_ms": 1735.73,
+            "p95_ms": 30634.17
+          },
+          "live_latency_samples": 4
+        },
+        "D007": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.75,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 0.8333333333333333,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 1.06,
+            "median_ms": 1.17,
+            "p95_ms": 1.53
+          },
+          "live_total_latency": {
+            "mean_ms": 3710.85,
+            "median_ms": 1559.93,
+            "p95_ms": 10027.01
+          },
+          "live_latency_samples": 4
+        },
+        "D008": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.5,
+          "recall_at_3": 0.75,
+          "mrr_at_3": 0.625,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.43,
+            "median_ms": 0.44,
+            "p95_ms": 0.56
+          },
+          "live_total_latency": {
+            "mean_ms": 1730.05,
+            "median_ms": 1869.22,
+            "p95_ms": 2515.6
+          },
+          "live_latency_samples": 4
+        },
+        "D009": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 0.0,
+          "recall_at_3": 0.75,
+          "mrr_at_3": 0.29166666666666663,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.84,
+            "median_ms": 0.81,
+            "p95_ms": 1.31
+          },
+          "live_total_latency": {
+            "mean_ms": 3495.69,
+            "median_ms": 1840.57,
+            "p95_ms": 8329.83
+          },
+          "live_latency_samples": 4
+        },
+        "D010": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.61,
+            "median_ms": 0.35,
+            "p95_ms": 1.32
+          },
+          "live_total_latency": {
+            "mean_ms": 1649.56,
+            "median_ms": 1641.82,
+            "p95_ms": 1797.63
+          },
+          "live_latency_samples": 4
+        },
+        "D011": {
+          "queries": 4,
+          "relevant": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "hit_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "mrr_at_3": 1.0,
+          "rejection_accuracy": null,
+          "false_rejection_rate": 0.0,
+          "local_retrieval_latency": {
+            "mean_ms": 0.33,
+            "median_ms": 0.3,
+            "p95_ms": 0.42
+          },
+          "live_total_latency": {
+            "mean_ms": 1283.31,
+            "median_ms": 1611.79,
+            "p95_ms": 1720.76
+          },
+          "live_latency_samples": 4
+        }
+      }
+    }
+  }
+}

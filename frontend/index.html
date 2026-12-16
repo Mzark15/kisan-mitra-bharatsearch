@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Kisan Mitra - BharatSearch</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="brand">
+        <span class="logo">🌾</span>
+        <div>
+            <h1>Kisan Mitra</h1>
+            <p>BharatSearch</p>
+        </div>
+    </div>
+
+    <select id="language" aria-label="Select language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+        <option value="mr">मराठी</option>
+        <option value="ta">தமிழ்</option>
+    </select>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <span class="model-label">
+            POWERED BY BHARATGEN PARAM 2
+        </span>
+
+        <h2 id="hero-title">
+            What's happening to your crop?
+        </h2>
+
+        <div id="crop-scope" class="crop-scope">Currently supporting rice crops.</div>
+<p id="hero-description">
+            Search agricultural information in your language.
+        </p>
+    </section>
+
+    <section class="panel">
+
+        <h3 id="search-title">Describe your symptoms</h3>
+
+        <textarea
+            id="query"
+            rows="4"
+            maxlength="1000"
+            placeholder="Example: Rice leaves have brown spots"
+        ></textarea>
+
+        <button id="search-btn" class="primary-btn">
+            Search symptoms
+        </button>
+
+    </section>
+
+    <section class="panel">
+
+        <h3 id="visual-title">Select visible symptoms</h3>
+
+        <p id="visual-description" class="muted">
+            Select one or more symptoms.
+        </p>
+
+        <p id="visual-notice" class="visual-notice">Select reference images that resemble your crop symptoms. This is not automatic image diagnosis.</p>
+<div id="symptom-grid" class="symptom-grid"></div>
+
+        <button id="visual-search-btn" class="primary-btn">
+            Find matching conditions
+        </button>
+
+    </section>
+
+    <div id="loading" class="hidden" role="status">
+        Searching agricultural knowledge...
+    </div>
+
+    <section id="results-section" class="hidden">
+
+        <h2 id="results-title">Matching conditions</h2>
+
+        <div id="message" role="status" aria-live="polite"></div>
+
+        <div id="results"></div>
+
+        <div id="performance"></div>
+
+    </section>
+
+    <div class="notice" id="main-notice">
+        Development prototype. Information is not
+        a confirmed diagnosis or verified treatment advice.
+    </div>
+
+</main>
+
+<footer>
+    Kisan Mitra - BharatSearch<br>
+    BharatGen Param 2 · Agricultural Semantic Search
+</footer>
+
+<script src="localization.js"></script>
+<script src="knowledge_translations.js"></script>
+<script src="app.js"></script>
+
+
+<div class="technical-navigation">
+    <a href="/app/evaluation.html">
+        Technical Evaluation & Architecture
+        <span aria-hidden="true">↗</span>
+    </a>
+    <small>
+        Powered by BharatGen Param 2 Embedding
+    </small>
+</div>
+
+</body>
+</html>

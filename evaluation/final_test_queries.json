@@ -1,0 +1,514 @@
+[
+  {
+    "query": "धान के खेत में खरपतवार नियंत्रण कैसे करें",
+    "language": "hi",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F001"
+  },
+  {
+    "query": "बैंक में नया खाता कैसे खोलें",
+    "language": "hi",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unrelated",
+    "query_id": "F002"
+  },
+  {
+    "query": "धान के पत्तों पर गहरे घेरे वाले गोल जंग जैसे निशान हैं",
+    "language": "hi",
+    "expected": "D001",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F003"
+  },
+  {
+    "query": "भाताच्या लोंब्यांमध्ये अपूर्ण वाढलेले फिकट तपकिरी दाणे आहेत",
+    "language": "mr",
+    "expected": "D008",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F004"
+  },
+  {
+    "query": "धान की सरकारी खरीद के लिए पंजीकरण कैसे करें",
+    "language": "hi",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F005"
+  },
+  {
+    "query": "நெல் இலைகளில் கருமையான விளிம்புகளுடன் வட்டமான பழுப்பு புள்ளிகள் உள்ளன",
+    "language": "ta",
+    "expected": "D001",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F006"
+  },
+  {
+    "query": "நெல் வயல் பச்சையாக இயல்பான வளர்ச்சியுடனும் சேதமற்ற இலைகளுடனும் உள்ளது",
+    "language": "ta",
+    "expected": "D011",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F007"
+  },
+  {
+    "query": "The paddy field looks uniformly green with normal growth and undamaged leaves",
+    "language": "en",
+    "expected": "D011",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F008"
+  },
+  {
+    "query": "Wheat leaves have orange rust pustules",
+    "language": "en",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F009"
+  },
+  {
+    "query": "Long eye shaped grey lesions are visible across the rice foliage",
+    "language": "en",
+    "expected": "D002",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F010"
+  },
+  {
+    "query": "Narrow wet translucent bands run along the veins of rice leaves",
+    "language": "en",
+    "expected": "D007",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F011"
+  },
+  {
+    "query": "कपास के पत्ते मुड़ रहे हैं",
+    "language": "hi",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F012"
+  },
+  {
+    "query": "Tomato fruits have black sunken patches",
+    "language": "en",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F013"
+  },
+  {
+    "query": "धान के कुछ दाने फूलकर हरे पीले चूर्ण वाले गोले बन गए हैं",
+    "language": "hi",
+    "expected": "D006",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F014"
+  },
+  {
+    "query": "நெல் இலை நரம்புகளின் அருகில் ஈரமான ஒளி ஊடுருவும் பட்டைகள் உள்ளன",
+    "language": "ta",
+    "expected": "D007",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F015"
+  },
+  {
+    "query": "Rice plants have galls on their roots caused by nematodes",
+    "language": "en",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F016"
+  },
+  {
+    "query": "வாழை இலைகளில் கருப்பு புள்ளிகள் உள்ளன",
+    "language": "ta",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F017"
+  },
+  {
+    "query": "धान की पत्तियां ऊपर के सिरे से नीचे की ओर सूख रही हैं",
+    "language": "hi",
+    "expected": "D003",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F018"
+  },
+  {
+    "query": "நெல் செடியின் உள் குருத்து மட்டும் காய்ந்துள்ளது",
+    "language": "ta",
+    "expected": "D005",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F019"
+  },
+  {
+    "query": "धान का अंदर वाला अंकुर सूख गया है लेकिन बाकी अंकुर जीवित हैं",
+    "language": "hi",
+    "expected": "D005",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F020"
+  },
+  {
+    "query": "भाताचे काही दाणे फुगून हिरवट पिवळ्या भुकटीचे गोळे झाले आहेत",
+    "language": "mr",
+    "expected": "D006",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F021"
+  },
+  {
+    "query": "भाताची पाने टोकापासून खाली वाळत चालली आहेत",
+    "language": "mr",
+    "expected": "D003",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F022"
+  },
+  {
+    "query": "भाताच्या पानांवर गडद कडा असलेले गोल तपकिरी चट्टे आहेत",
+    "language": "mr",
+    "expected": "D001",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F023"
+  },
+  {
+    "query": "धान की नई पत्तियां विकृत हैं और उन पर फीकी पीली धारियां हैं",
+    "language": "hi",
+    "expected": "D009",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F024"
+  },
+  {
+    "query": "The innermost rice shoot has dried although surrounding shoots are alive",
+    "language": "en",
+    "expected": "D005",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F025"
+  },
+  {
+    "query": "சில நெல் மணிகள் பச்சை மஞ்சள் தூள் உருண்டைகளாக மாறியுள்ளன",
+    "language": "ta",
+    "expected": "D006",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F026"
+  },
+  {
+    "query": "Paddy plants are unusually short with orange foliage and very few shoots",
+    "language": "en",
+    "expected": "D004",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F027"
+  },
+  {
+    "query": "भाताची नवीन पाने विकृत असून त्यावर फिकट पिवळे पट्टे आहेत",
+    "language": "mr",
+    "expected": "D009",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F028"
+  },
+  {
+    "query": "धान की बालियों में अधूरे विकसित हल्के भूरे दाने हैं",
+    "language": "hi",
+    "expected": "D008",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F029"
+  },
+  {
+    "query": "நெல் இலைகள் நுனியிலிருந்து கீழ்நோக்கி உலர்கின்றன",
+    "language": "ta",
+    "expected": "D003",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F030"
+  },
+  {
+    "query": "The rice foliage is drying progressively from the tip downwards",
+    "language": "en",
+    "expected": "D003",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F031"
+  },
+  {
+    "query": "धान की पत्तियों की नसों के साथ पानी जैसी पतली पारदर्शी पट्टियां हैं",
+    "language": "hi",
+    "expected": "D007",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F032"
+  },
+  {
+    "query": "धान के पौधों की बढ़वार कम है और पत्ते नारंगी हो गए हैं",
+    "language": "hi",
+    "expected": "D004",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F033"
+  },
+  {
+    "query": "நெல் அறுவடை இயந்திரத்தின் வாடகை எவ்வளவு",
+    "language": "ta",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F034"
+  },
+  {
+    "query": "எனது கணினியில் இணையத்தை எவ்வாறு இணைப்பது",
+    "language": "ta",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unrelated",
+    "query_id": "F035"
+  },
+  {
+    "query": "भाताचे शेत हिरवेगार असून वाढ सामान्य आहे आणि पाने निरोगी दिसतात",
+    "language": "mr",
+    "expected": "D011",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F036"
+  },
+  {
+    "query": "How can I change my mobile phone password",
+    "language": "en",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unrelated",
+    "query_id": "F037"
+  },
+  {
+    "query": "What is today's market price for basmati rice",
+    "language": "en",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F038"
+  },
+  {
+    "query": "भाताचा आतील कोंब सुकला आहे पण बाकीचे कोंब जिवंत आहेत",
+    "language": "mr",
+    "expected": "D005",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F039"
+  },
+  {
+    "query": "நெல் இலைகளில் கண் வடிவ நீண்ட சாம்பல் நிற புள்ளிகள் உள்ளன",
+    "language": "ta",
+    "expected": "D002",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F040"
+  },
+  {
+    "query": "धान की पत्तियों पर आंख के आकार के लंबे धूसर निशान हैं",
+    "language": "hi",
+    "expected": "D002",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F041"
+  },
+  {
+    "query": "ऊसाच्या पानांवर लाल पट्टे दिसत आहेत",
+    "language": "mr",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F042"
+  },
+  {
+    "query": "My paddy has round rusty marks surrounded by darker rings",
+    "language": "en",
+    "expected": "D001",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F043"
+  },
+  {
+    "query": "நெல் வயலில் களைகளை எவ்வாறு அகற்றுவது",
+    "language": "ta",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F044"
+  },
+  {
+    "query": "The rice panicles contain poorly developed pale brown kernels",
+    "language": "en",
+    "expected": "D008",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F045"
+  },
+  {
+    "query": "कीटों ने धान के पत्तों की हरी सतह खुरचकर सफेद समानांतर निशान बना दिए हैं",
+    "language": "hi",
+    "expected": "D010",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F046"
+  },
+  {
+    "query": "நெல் கதிர்களில் முழுமையாக வளராத வெளிர் பழுப்பு மணிகள் உள்ளன",
+    "language": "ta",
+    "expected": "D008",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F047"
+  },
+  {
+    "query": "मुंबई ते पुणे बसचे तिकीट कसे काढावे",
+    "language": "mr",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unrelated",
+    "query_id": "F048"
+  },
+  {
+    "query": "सोयाबीनच्या पानांवर तपकिरी डाग आहेत",
+    "language": "mr",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F049"
+  },
+  {
+    "query": "Insect scraping has removed green tissue leaving parallel white scars on paddy leaves",
+    "language": "en",
+    "expected": "D010",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F050"
+  },
+  {
+    "query": "आलू के पत्तों पर काले धब्बे हैं",
+    "language": "hi",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F051"
+  },
+  {
+    "query": "भाताच्या पानांच्या शिरांलगत ओलसर पारदर्शक पट्टे दिसतात",
+    "language": "mr",
+    "expected": "D007",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F052"
+  },
+  {
+    "query": "புதிய நெல் இலைகள் வடிவம் மாறி வெளிர் மஞ்சள் கோடுகளுடன் உள்ளன",
+    "language": "ta",
+    "expected": "D009",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F053"
+  },
+  {
+    "query": "பூச்சிகள் நெல் இலைகளின் பச்சை திசுக்களை சுரண்டி வெள்ளை இணை கோடுகளை ஏற்படுத்தியுள்ளன",
+    "language": "ta",
+    "expected": "D010",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F054"
+  },
+  {
+    "query": "किडींनी भाताच्या पानांचा हिरवा भाग खरवडून पांढरे समांतर व्रण केले आहेत",
+    "language": "mr",
+    "expected": "D010",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F055"
+  },
+  {
+    "query": "भाताची वाढ कमी झाली असून पाने नारिंगी आणि फुटवे कमी आहेत",
+    "language": "mr",
+    "expected": "D004",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F056"
+  },
+  {
+    "query": "भाताच्या पानांवर डोळ्याच्या आकाराचे लांब राखाडी डाग आहेत",
+    "language": "mr",
+    "expected": "D002",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F057"
+  },
+  {
+    "query": "மக்காச்சோள இலைகளில் நீண்ட பழுப்பு புள்ளிகள் உள்ளன",
+    "language": "ta",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F058"
+  },
+  {
+    "query": "धान का खेत हरा भरा है और पत्तियों में कोई दिखाई देने वाला नुकसान नहीं है",
+    "language": "hi",
+    "expected": "D011",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F059"
+  },
+  {
+    "query": "भाताच्या मुळांवर गाठी तयार झाल्या आहेत",
+    "language": "mr",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F060"
+  },
+  {
+    "query": "भाताला पाणी देण्यासाठी किती वीज लागते",
+    "language": "mr",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F061"
+  },
+  {
+    "query": "New rice leaves are deformed with pale chlorotic stripes",
+    "language": "en",
+    "expected": "D009",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F062"
+  },
+  {
+    "query": "Individual rice kernels have swollen into greenish yellow powdery masses",
+    "language": "en",
+    "expected": "D006",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F063"
+  },
+  {
+    "query": "நெல் செடிகளின் வளர்ச்சி குறைந்து இலைகள் ஆரஞ்சு நிறமாக உள்ளன",
+    "language": "ta",
+    "expected": "D004",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F064"
+  }
+]

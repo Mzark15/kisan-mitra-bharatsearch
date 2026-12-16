@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.DS_Store
+.pytest_cache/
+data/raw/
+
+backups/
+
+# Temporary evaluation caches
+evaluation/query_vector_cache/
+evaluation/final_vector_cache/
+
+# Local development
+.vscode/
+.idea/
+*.log
+
+# Reference photographs pending redistribution clearance
+frontend/assets/images/**/*.jpg

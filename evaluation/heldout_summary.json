@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-12-16T16:59:26.502133+00:00",
+  "model": "param2-embedding",
+  "benchmark": "heldout_v1",
+  "english_weight": 0.3,
+  "multilingual_weight": 0.7,
+  "relevance_threshold": 0.55,
+  "overall": {
+    "queries": 108,
+    "relevant_queries": 88,
+    "irrelevant_queries": 20,
+    "api_errors": 0,
+    "hit_at_1": 0.625,
+    "recall_at_3": 0.8977272727272727,
+    "mrr_at_3": 0.7405303030303032,
+    "rejection_accuracy": 1.0,
+    "false_rejection_rate": 0.0,
+    "mean_latency_ms": 2318.56,
+    "median_latency_ms": 1418.49,
+    "p95_latency_ms": 3760.81
+  },
+  "by_language": {
+    "en": {
+      "queries": 27,
+      "relevant_queries": 22,
+      "irrelevant_queries": 5,
+      "api_errors": 0,
+      "hit_at_1": 0.7272727272727273,
+      "recall_at_3": 0.9090909090909091,
+      "mrr_at_3": 0.8030303030303029,
+      "rejection_accuracy": 1.0,
+      "false_rejection_rate": 0.0,
+      "mean_latency_ms": 1695.11,
+      "median_latency_ms": 1434.86,
+      "p95_latency_ms": 3821.4
+    },
+    "hi": {
+      "queries": 27,
+      "relevant_queries": 22,
+      "irrelevant_queries": 5,
+      "api_errors": 0,
+      "hit_at_1": 0.6818181818181818,
+      "recall_at_3": 0.9545454545454546,
+      "mrr_at_3": 0.8106060606060607,
+      "rejection_accuracy": 1.0,
+      "false_rejection_rate": 0.0,
+      "mean_latency_ms": 3760.56,
+      "median_latency_ms": 1357.61,
+      "p95_latency_ms": 2755.51
+    },
+    "mr": {
+      "queries": 27,
+      "relevant_queries": 22,
+      "irrelevant_queries": 5,
+      "api_errors": 0,
+      "hit_at_1": 0.5454545454545454,
+      "recall_at_3": 0.9090909090909091,
+      "mrr_at_3": 0.6818181818181819,
+      "rejection_accuracy": 1.0,
+      "false_rejection_rate": 0.0,
+      "mean_latency_ms": 2184.03,
+      "median_latency_ms": 1327.53,
+      "p95_latency_ms": 4240.25
+    },
+    "ta": {
+      "queries": 27,
+      "relevant_queries": 22,
+      "irrelevant_queries": 5,
+      "api_errors": 0,
+      "hit_at_1": 0.5454545454545454,
+      "recall_at_3": 0.8181818181818182,
+      "mrr_at_3": 0.6666666666666666,
+      "rejection_accuracy": 1.0,
+      "false_rejection_rate": 0.0,
+      "mean_latency_ms": 1634.55,
+      "median_latency_ms": 1527.29,
+      "p95_latency_ms": 3532.79
+    }
+  }
+}

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "D001",
+    "name": "Brown Spot",
+    "category": "Fungal disease",
+    "crop": "Rice",
+    "text": "Rice leaves develop circular or oval brown spots with dark margins and grey centres.",
+    "verification_status": "development_only",
+    "image_folder": "brown_spot",
+    "affected_plant_parts": [
+      "leaf",
+      "grain"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  },
+  {
+    "id": "D002",
+    "name": "Rice Blast",
+    "category": "Fungal disease",
+    "crop": "Rice",
+    "text": "Rice leaves develop spindle-shaped lesions with grey centres and brown margins.",
+    "verification_status": "development_only",
+    "image_folder": "blast",
+    "affected_plant_parts": [
+      "leaf",
+      "neck",
+      "panicle"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  },
+  {
+    "id": "D003",
+    "name": "Bacterial Leaf Blight",
+    "category": "Bacterial disease",
+    "crop": "Rice",
+    "text": "Rice leaf tips and margins turn yellow and gradually become dry.",
+    "verification_status": "development_only",
+    "image_folder": "bacterial_leaf_blight",
+    "affected_plant_parts": [
+      "leaf"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  },
+  {
+    "id": "D004",
+    "name": "Rice Tungro",
+    "category": "Viral disease",
+    "crop": "Rice",
+    "text": "Rice plants show yellow-orange leaves, stunted growth and reduced tillering.",
+    "verification_status": "development_only",
+    "image_folder": "tungro",
+    "affected_plant_parts": [
+      "leaf",
+      "whole plant"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  },
+  {
+    "id": "D005",
+    "name": "Yellow Stem Borer",
+    "category": "Insect pest",
+    "crop": "Rice",
+    "text": "The central shoot of a rice plant dries and dies due to stem borer damage.",
+    "verification_status": "development_only",
+    "image_folder": "dead_heart",
+    "affected_plant_parts": [
+      "stem",
+      "central shoot",
+      "panicle"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  },
+  {
+    "id": "D006",
+    "name": "False Smut",
+    "category": "Fungal disease",
+    "crop": "Rice",
+    "text": "Rice grains are replaced by yellow-orange or green fungal balls on the panicle.",
+    "verification_status": "development_only",
+    "image_folder": null,
+    "affected_plant_parts": [
+      "grain",
+      "panicle"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  },
+  {
+    "id": "D007",
+    "name": "Bacterial Leaf Streak",
+    "category": "Bacterial disease",
+    "crop": "Rice",
+    "text": "Rice leaves develop narrow, translucent, water-soaked streaks between the veins. These streaks gradually become yellow or brown.",
+    "verification_status": "development_only",
+    "image_folder": "bacterial_leaf_streak",
+    "affected_plant_parts": [
+      "leaf"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  },
+  {
+    "id": "D008",
+    "name": "Bacterial Panicle Blight",
+    "category": "Bacterial disease",
+    "crop": "Rice",
+    "text": "Rice grains show discoloration, poor grain filling and partial sterility. Affected panicles may contain light brown grains.",
+    "verification_status": "development_only",
+    "image_folder": "bacterial_panicle_blight",
+    "affected_plant_parts": [
+      "grain",
+      "panicle"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  },
+  {
+    "id": "D009",
+    "name": "Downy Mildew",
+    "category": "Oomycete disease",
+    "crop": "Rice",
+    "text": "Rice plants may show pale yellow leaves, chlorotic streaks, distorted growth and malformed leaves.",
+    "verification_status": "development_only",
+    "image_folder": "downy_mildew",
+    "affected_plant_parts": [
+      "leaf",
+      "whole plant"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  },
+  {
+    "id": "D010",
+    "name": "Rice Hispa",
+    "category": "Insect pest",
+    "crop": "Rice",
+    "text": "Rice leaves show white parallel streaks caused by scraping of leaf tissue. Leaves may become dry and damaged.",
+    "verification_status": "development_only",
+    "image_folder": "hispa",
+    "affected_plant_parts": [
+      "leaf"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  },
+  {
+    "id": "D011",
+    "name": "Healthy Rice",
+    "category": "Healthy crop reference",
+    "crop": "Rice",
+    "text": "Rice plants have normally developed green leaves without visible lesions, abnormal discoloration or obvious pest damage.",
+    "verification_status": "development_only",
+    "image_folder": "normal",
+    "affected_plant_parts": [
+      "whole plant"
+    ],
+    "causes": [],
+    "prevention": [],
+    "management": [],
+    "sources": []
+  }
+]

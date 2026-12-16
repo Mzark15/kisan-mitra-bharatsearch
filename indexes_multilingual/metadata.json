@@ -1,0 +1,867 @@
+{
+  "model": "param2-embedding",
+  "dimensions": 2048,
+  "documents": [
+    {
+      "id": "D001",
+      "name": "Brown Spot",
+      "category": "Fungal disease",
+      "crop": "Rice",
+      "text": "Rice leaves develop circular or oval brown spots with dark margins and grey centres.",
+      "verification_status": "development_only",
+      "image_folder": "brown_spot",
+      "affected_plant_parts": [
+        "leaf",
+        "grain"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D001_en"
+    },
+    {
+      "id": "D001",
+      "name": "भूरा धब्बा रोग",
+      "category": "कवक जनित रोग",
+      "crop": "Rice",
+      "text": "धान के पत्तों पर गहरे किनारों और सलेटी केंद्र वाले गोल या अंडाकार भूरे धब्बे दिखाई देते हैं।",
+      "verification_status": "development_only",
+      "image_folder": "brown_spot",
+      "affected_plant_parts": [
+        "leaf",
+        "grain"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D001_hi",
+      "language": "hi",
+      "canonical_name": "Brown Spot"
+    },
+    {
+      "id": "D001",
+      "name": "तपकिरी ठिपके रोग",
+      "category": "बुरशीजन्य रोग",
+      "crop": "Rice",
+      "text": "भाताच्या पानांवर गडद कडा आणि राखाडी मध्यभाग असलेले गोल किंवा अंडाकृती तपकिरी ठिपके दिसतात.",
+      "verification_status": "development_only",
+      "image_folder": "brown_spot",
+      "affected_plant_parts": [
+        "leaf",
+        "grain"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D001_mr",
+      "language": "mr",
+      "canonical_name": "Brown Spot"
+    },
+    {
+      "id": "D001",
+      "name": "பழுப்பு புள்ளி நோய்",
+      "category": "பூஞ்சை நோய்",
+      "crop": "Rice",
+      "text": "நெல் இலைகளில் கருமையான விளிம்புகளும் சாம்பல் நிற மையமும் கொண்ட வட்டமான அல்லது நீள்வட்டமான பழுப்பு புள்ளிகள் தோன்றும்.",
+      "verification_status": "development_only",
+      "image_folder": "brown_spot",
+      "affected_plant_parts": [
+        "leaf",
+        "grain"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D001_ta",
+      "language": "ta",
+      "canonical_name": "Brown Spot"
+    },
+    {
+      "id": "D002",
+      "name": "Rice Blast",
+      "category": "Fungal disease",
+      "crop": "Rice",
+      "text": "Rice leaves develop spindle-shaped lesions with grey centres and brown margins.",
+      "verification_status": "development_only",
+      "image_folder": "blast",
+      "affected_plant_parts": [
+        "leaf",
+        "neck",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D002_en"
+    },
+    {
+      "id": "D002",
+      "name": "धान का ब्लास्ट रोग",
+      "category": "कवक जनित रोग",
+      "crop": "Rice",
+      "text": "धान के पत्तों पर सलेटी केंद्र और भूरे किनारों वाले लंबे नुकीले धब्बे दिखाई देते हैं।",
+      "verification_status": "development_only",
+      "image_folder": "blast",
+      "affected_plant_parts": [
+        "leaf",
+        "neck",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D002_hi",
+      "language": "hi",
+      "canonical_name": "Rice Blast"
+    },
+    {
+      "id": "D002",
+      "name": "भातावरील करपा रोग",
+      "category": "बुरशीजन्य रोग",
+      "crop": "Rice",
+      "text": "भाताच्या पानांवर राखाडी मध्यभाग आणि तपकिरी कडा असलेले लांबट टोकदार डाग दिसतात.",
+      "verification_status": "development_only",
+      "image_folder": "blast",
+      "affected_plant_parts": [
+        "leaf",
+        "neck",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D002_mr",
+      "language": "mr",
+      "canonical_name": "Rice Blast"
+    },
+    {
+      "id": "D002",
+      "name": "நெல் குலை நோய்",
+      "category": "பூஞ்சை நோய்",
+      "crop": "Rice",
+      "text": "நெல் இலைகளில் சாம்பல் நிற மையமும் பழுப்பு நிற விளிம்புகளும் கொண்ட நீண்ட கூர்மையான புள்ளிகள் தோன்றும்.",
+      "verification_status": "development_only",
+      "image_folder": "blast",
+      "affected_plant_parts": [
+        "leaf",
+        "neck",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D002_ta",
+      "language": "ta",
+      "canonical_name": "Rice Blast"
+    },
+    {
+      "id": "D003",
+      "name": "Bacterial Leaf Blight",
+      "category": "Bacterial disease",
+      "crop": "Rice",
+      "text": "Rice leaf tips and margins turn yellow and gradually become dry.",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_leaf_blight",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D003_en"
+    },
+    {
+      "id": "D003",
+      "name": "जीवाणु पत्ती झुलसा रोग",
+      "category": "जीवाणु जनित रोग",
+      "crop": "Rice",
+      "text": "धान के पत्तों के सिरे और किनारे पीले होकर धीरे-धीरे सूखने लगते हैं।",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_leaf_blight",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D003_hi",
+      "language": "hi",
+      "canonical_name": "Bacterial Leaf Blight"
+    },
+    {
+      "id": "D003",
+      "name": "जिवाणूजन्य पान करपा",
+      "category": "जिवाणूजन्य रोग",
+      "crop": "Rice",
+      "text": "भाताच्या पानांची टोके आणि कडा पिवळ्या पडतात व हळूहळू वाळतात.",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_leaf_blight",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D003_mr",
+      "language": "mr",
+      "canonical_name": "Bacterial Leaf Blight"
+    },
+    {
+      "id": "D003",
+      "name": "பாக்டீரியா இலைக்கருகல் நோய்",
+      "category": "பாக்டீரியா நோய்",
+      "crop": "Rice",
+      "text": "நெல் இலைகளின் நுனிகளும் விளிம்புகளும் மஞ்சள் நிறமாகி படிப்படியாக உலர்கின்றன.",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_leaf_blight",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D003_ta",
+      "language": "ta",
+      "canonical_name": "Bacterial Leaf Blight"
+    },
+    {
+      "id": "D004",
+      "name": "Rice Tungro",
+      "category": "Viral disease",
+      "crop": "Rice",
+      "text": "Rice plants show yellow-orange leaves, stunted growth and reduced tillering.",
+      "verification_status": "development_only",
+      "image_folder": "tungro",
+      "affected_plant_parts": [
+        "leaf",
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D004_en"
+    },
+    {
+      "id": "D004",
+      "name": "धान का टुंग्रो रोग",
+      "category": "विषाणु जनित रोग",
+      "crop": "Rice",
+      "text": "धान के पत्ते पीले या नारंगी हो जाते हैं। पौधों की वृद्धि और कल्लों की संख्या कम हो जाती है।",
+      "verification_status": "development_only",
+      "image_folder": "tungro",
+      "affected_plant_parts": [
+        "leaf",
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D004_hi",
+      "language": "hi",
+      "canonical_name": "Rice Tungro"
+    },
+    {
+      "id": "D004",
+      "name": "भाताचा टुंग्रो रोग",
+      "category": "विषाणूजन्य रोग",
+      "crop": "Rice",
+      "text": "भाताची पाने पिवळी किंवा नारिंगी होतात. झाडांची वाढ खुंटते आणि फुटव्यांची संख्या कमी होते.",
+      "verification_status": "development_only",
+      "image_folder": "tungro",
+      "affected_plant_parts": [
+        "leaf",
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D004_mr",
+      "language": "mr",
+      "canonical_name": "Rice Tungro"
+    },
+    {
+      "id": "D004",
+      "name": "நெல் டுங்ரோ நோய்",
+      "category": "வைரஸ் நோய்",
+      "crop": "Rice",
+      "text": "நெல் இலைகள் மஞ்சள் அல்லது ஆரஞ்சு நிறமாக மாறுகின்றன. வளர்ச்சியும் தூர்கட்டுதலும் குறைகின்றன.",
+      "verification_status": "development_only",
+      "image_folder": "tungro",
+      "affected_plant_parts": [
+        "leaf",
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D004_ta",
+      "language": "ta",
+      "canonical_name": "Rice Tungro"
+    },
+    {
+      "id": "D005",
+      "name": "Yellow Stem Borer",
+      "category": "Insect pest",
+      "crop": "Rice",
+      "text": "The central shoot of a rice plant dries and dies due to stem borer damage.",
+      "verification_status": "development_only",
+      "image_folder": "dead_heart",
+      "affected_plant_parts": [
+        "stem",
+        "central shoot",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D005_en"
+    },
+    {
+      "id": "D005",
+      "name": "पीला तना छेदक",
+      "category": "कीट",
+      "crop": "Rice",
+      "text": "तना छेदक के नुकसान से धान का बीच वाला तना सूखकर मर जाता है।",
+      "verification_status": "development_only",
+      "image_folder": "dead_heart",
+      "affected_plant_parts": [
+        "stem",
+        "central shoot",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D005_hi",
+      "language": "hi",
+      "canonical_name": "Yellow Stem Borer"
+    },
+    {
+      "id": "D005",
+      "name": "पिवळा खोडकिडा",
+      "category": "कीड",
+      "crop": "Rice",
+      "text": "खोडकिड्याच्या प्रादुर्भावामुळे भाताचा मधला कोंब वाळून मरतो.",
+      "verification_status": "development_only",
+      "image_folder": "dead_heart",
+      "affected_plant_parts": [
+        "stem",
+        "central shoot",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D005_mr",
+      "language": "mr",
+      "canonical_name": "Yellow Stem Borer"
+    },
+    {
+      "id": "D005",
+      "name": "மஞ்சள் தண்டுத் துளைப்பான்",
+      "category": "பூச்சி",
+      "crop": "Rice",
+      "text": "தண்டுத் துளைப்பான் தாக்குதலால் நெல் செடியின் நடுத்தண்டு உலர்ந்து இறக்கிறது.",
+      "verification_status": "development_only",
+      "image_folder": "dead_heart",
+      "affected_plant_parts": [
+        "stem",
+        "central shoot",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D005_ta",
+      "language": "ta",
+      "canonical_name": "Yellow Stem Borer"
+    },
+    {
+      "id": "D006",
+      "name": "False Smut",
+      "category": "Fungal disease",
+      "crop": "Rice",
+      "text": "Rice grains are replaced by yellow-orange or green fungal balls on the panicle.",
+      "verification_status": "development_only",
+      "image_folder": null,
+      "affected_plant_parts": [
+        "grain",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D006_en"
+    },
+    {
+      "id": "D006",
+      "name": "आभासी कंड रोग",
+      "category": "कवक जनित रोग",
+      "crop": "Rice",
+      "text": "धान की बालियों में दानों की जगह पीले, नारंगी या हरे रंग के फफूंद के गोले दिखाई देते हैं।",
+      "verification_status": "development_only",
+      "image_folder": null,
+      "affected_plant_parts": [
+        "grain",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D006_hi",
+      "language": "hi",
+      "canonical_name": "False Smut"
+    },
+    {
+      "id": "D006",
+      "name": "भाताचा आभासी काणी रोग",
+      "category": "बुरशीजन्य रोग",
+      "crop": "Rice",
+      "text": "भाताच्या लोंबीतील दाण्यांच्या जागी पिवळ्या, नारिंगी किंवा हिरव्या रंगाचे बुरशीचे गोळे दिसतात.",
+      "verification_status": "development_only",
+      "image_folder": null,
+      "affected_plant_parts": [
+        "grain",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D006_mr",
+      "language": "mr",
+      "canonical_name": "False Smut"
+    },
+    {
+      "id": "D006",
+      "name": "நெல் பொய்க்கரிப்பூட்டை நோய்",
+      "category": "பூஞ்சை நோய்",
+      "crop": "Rice",
+      "text": "நெல் கதிர்களில் தானியங்களுக்குப் பதிலாக மஞ்சள், ஆரஞ்சு அல்லது பச்சை நிற பூஞ்சை உருண்டைகள் தோன்றுகின்றன.",
+      "verification_status": "development_only",
+      "image_folder": null,
+      "affected_plant_parts": [
+        "grain",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D006_ta",
+      "language": "ta",
+      "canonical_name": "False Smut"
+    },
+    {
+      "id": "D007",
+      "name": "Bacterial Leaf Streak",
+      "category": "Bacterial disease",
+      "crop": "Rice",
+      "text": "Rice leaves develop narrow, translucent, water-soaked streaks between the veins. These streaks gradually become yellow or brown.",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_leaf_streak",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D007_en"
+    },
+    {
+      "id": "D007",
+      "name": "जीवाणु पत्ती धारी रोग",
+      "category": "जीवाणु जनित रोग",
+      "crop": "Rice",
+      "text": "धान के पत्तों की नसों के बीच पतली पानी जैसी धारियां दिखाई देती हैं, जो बाद में पीली या भूरी हो जाती हैं।",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_leaf_streak",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D007_hi",
+      "language": "hi",
+      "canonical_name": "Bacterial Leaf Streak"
+    },
+    {
+      "id": "D007",
+      "name": "जिवाणूजन्य पान पट्टा रोग",
+      "category": "जिवाणूजन्य रोग",
+      "crop": "Rice",
+      "text": "भाताच्या पानांच्या शिरांमध्ये अरुंद पाणथळ पट्टे दिसतात. नंतर ते पिवळे किंवा तपकिरी होतात.",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_leaf_streak",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D007_mr",
+      "language": "mr",
+      "canonical_name": "Bacterial Leaf Streak"
+    },
+    {
+      "id": "D007",
+      "name": "பாக்டீரியா இலைக்கோடு நோய்",
+      "category": "பாக்டீரியா நோய்",
+      "crop": "Rice",
+      "text": "நெல் இலை நரம்புகளுக்கு இடையில் நீர் ஊறிய குறுகிய கோடுகள் தோன்றி பின்னர் மஞ்சள் அல்லது பழுப்பு நிறமாகின்றன.",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_leaf_streak",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D007_ta",
+      "language": "ta",
+      "canonical_name": "Bacterial Leaf Streak"
+    },
+    {
+      "id": "D008",
+      "name": "Bacterial Panicle Blight",
+      "category": "Bacterial disease",
+      "crop": "Rice",
+      "text": "Rice grains show discoloration, poor grain filling and partial sterility. Affected panicles may contain light brown grains.",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_panicle_blight",
+      "affected_plant_parts": [
+        "grain",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D008_en"
+    },
+    {
+      "id": "D008",
+      "name": "जीवाणु बाली झुलसा रोग",
+      "category": "जीवाणु जनित रोग",
+      "crop": "Rice",
+      "text": "धान के दानों का रंग बदल जाता है और दाने पूरी तरह नहीं भरते।",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_panicle_blight",
+      "affected_plant_parts": [
+        "grain",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D008_hi",
+      "language": "hi",
+      "canonical_name": "Bacterial Panicle Blight"
+    },
+    {
+      "id": "D008",
+      "name": "जिवाणूजन्य लोंबी करपा",
+      "category": "जिवाणूजन्य रोग",
+      "crop": "Rice",
+      "text": "भाताच्या दाण्यांचा रंग बदलतो आणि दाणे पूर्णपणे भरत नाहीत.",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_panicle_blight",
+      "affected_plant_parts": [
+        "grain",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D008_mr",
+      "language": "mr",
+      "canonical_name": "Bacterial Panicle Blight"
+    },
+    {
+      "id": "D008",
+      "name": "பாக்டீரியா கதிர் கருகல் நோய்",
+      "category": "பாக்டீரியா நோய்",
+      "crop": "Rice",
+      "text": "நெல் தானியங்களின் நிறம் மாறி தானிய நிரப்புதல் குறைகிறது.",
+      "verification_status": "development_only",
+      "image_folder": "bacterial_panicle_blight",
+      "affected_plant_parts": [
+        "grain",
+        "panicle"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D008_ta",
+      "language": "ta",
+      "canonical_name": "Bacterial Panicle Blight"
+    },
+    {
+      "id": "D009",
+      "name": "Downy Mildew",
+      "category": "Oomycete disease",
+      "crop": "Rice",
+      "text": "Rice plants may show pale yellow leaves, chlorotic streaks, distorted growth and malformed leaves.",
+      "verification_status": "development_only",
+      "image_folder": "downy_mildew",
+      "affected_plant_parts": [
+        "leaf",
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D009_en"
+    },
+    {
+      "id": "D009",
+      "name": "मृदुरोमिल आसिता रोग",
+      "category": "ऊमाइसीट जनित रोग",
+      "crop": "Rice",
+      "text": "धान के पत्ते हल्के पीले हो जाते हैं और पौधों की वृद्धि असामान्य हो सकती है।",
+      "verification_status": "development_only",
+      "image_folder": "downy_mildew",
+      "affected_plant_parts": [
+        "leaf",
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D009_hi",
+      "language": "hi",
+      "canonical_name": "Downy Mildew"
+    },
+    {
+      "id": "D009",
+      "name": "केवडा रोग",
+      "category": "ऊमायसीटजन्य रोग",
+      "crop": "Rice",
+      "text": "भाताची पाने फिकट पिवळी होतात. पानांचा आकार आणि झाडांची वाढ बदलू शकते.",
+      "verification_status": "development_only",
+      "image_folder": "downy_mildew",
+      "affected_plant_parts": [
+        "leaf",
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D009_mr",
+      "language": "mr",
+      "canonical_name": "Downy Mildew"
+    },
+    {
+      "id": "D009",
+      "name": "அடிச்சாம்பல் நோய்",
+      "category": "ஊமைசீட் நோய்",
+      "crop": "Rice",
+      "text": "நெல் இலைகள் வெளிர் மஞ்சள் நிறமாகி வளர்ச்சி மற்றும் இலை வடிவம் பாதிக்கப்படலாம்.",
+      "verification_status": "development_only",
+      "image_folder": "downy_mildew",
+      "affected_plant_parts": [
+        "leaf",
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D009_ta",
+      "language": "ta",
+      "canonical_name": "Downy Mildew"
+    },
+    {
+      "id": "D010",
+      "name": "Rice Hispa",
+      "category": "Insect pest",
+      "crop": "Rice",
+      "text": "Rice leaves show white parallel streaks caused by scraping of leaf tissue. Leaves may become dry and damaged.",
+      "verification_status": "development_only",
+      "image_folder": "hispa",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D010_en"
+    },
+    {
+      "id": "D010",
+      "name": "धान का हिस्पा कीट",
+      "category": "कीट",
+      "crop": "Rice",
+      "text": "पत्तियों पर सफेद समानांतर धारियां दिखाई देती हैं। प्रभावित पत्तियां सूख सकती हैं।",
+      "verification_status": "development_only",
+      "image_folder": "hispa",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D010_hi",
+      "language": "hi",
+      "canonical_name": "Rice Hispa"
+    },
+    {
+      "id": "D010",
+      "name": "भातावरील हिस्पा कीड",
+      "category": "कीड",
+      "crop": "Rice",
+      "text": "पानांवर पांढरे समांतर पट्टे दिसतात. प्रभावित पाने वाळू शकतात.",
+      "verification_status": "development_only",
+      "image_folder": "hispa",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D010_mr",
+      "language": "mr",
+      "canonical_name": "Rice Hispa"
+    },
+    {
+      "id": "D010",
+      "name": "நெல் ஹிஸ்பா பூச்சி",
+      "category": "பூச்சி",
+      "crop": "Rice",
+      "text": "நெல் இலைகளில் வெள்ளை இணையான கோடுகள் தோன்றி இலைகள் உலரலாம்.",
+      "verification_status": "development_only",
+      "image_folder": "hispa",
+      "affected_plant_parts": [
+        "leaf"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D010_ta",
+      "language": "ta",
+      "canonical_name": "Rice Hispa"
+    },
+    {
+      "id": "D011",
+      "name": "Healthy Rice",
+      "category": "Healthy crop reference",
+      "crop": "Rice",
+      "text": "Rice plants have normally developed green leaves without visible lesions, abnormal discoloration or obvious pest damage.",
+      "verification_status": "development_only",
+      "image_folder": "normal",
+      "affected_plant_parts": [
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "language": "en",
+      "document_id": "D011_en"
+    },
+    {
+      "id": "D011",
+      "name": "स्वस्थ धान",
+      "category": "स्वस्थ फसल का संदर्भ",
+      "crop": "Rice",
+      "text": "धान के पत्ते सामान्य रूप से हरे हैं और कोई स्पष्ट रोग के लक्षण दिखाई नहीं देते।",
+      "verification_status": "development_only",
+      "image_folder": "normal",
+      "affected_plant_parts": [
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D011_hi",
+      "language": "hi",
+      "canonical_name": "Healthy Rice"
+    },
+    {
+      "id": "D011",
+      "name": "निरोगी भात",
+      "category": "निरोगी पिकाचा संदर्भ",
+      "crop": "Rice",
+      "text": "भाताची पाने सामान्यपणे हिरवी असून रोगाची स्पष्ट लक्षणे दिसत नाहीत.",
+      "verification_status": "development_only",
+      "image_folder": "normal",
+      "affected_plant_parts": [
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D011_mr",
+      "language": "mr",
+      "canonical_name": "Healthy Rice"
+    },
+    {
+      "id": "D011",
+      "name": "ஆரோக்கியமான நெல்",
+      "category": "ஆரோக்கியமான பயிர் குறிப்பு",
+      "crop": "Rice",
+      "text": "நெல் இலைகள் இயல்பான பச்சை நிறத்தில் உள்ளன. வெளிப்படையான நோய் அறிகுறிகள் இல்லை.",
+      "verification_status": "development_only",
+      "image_folder": "normal",
+      "affected_plant_parts": [
+        "whole plant"
+      ],
+      "causes": [],
+      "prevention": [],
+      "management": [],
+      "sources": [],
+      "document_id": "D011_ta",
+      "language": "ta",
+      "canonical_name": "Healthy Rice"
+    }
+  ]
+}

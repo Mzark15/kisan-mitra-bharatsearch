@@ -1,0 +1,2555 @@
+[
+  {
+    "query": "धान के खेत में खरपतवार नियंत्रण कैसे करें",
+    "language": "hi",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F001",
+    "predicted": [
+      "D005",
+      "D003",
+      "D010"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1684.9721669859719,
+    "retrieval_latency_ms": 0.46883299364708364,
+    "total_latency_ms": 1685.440999979619,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D005",
+      "D003",
+      "D010"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_topic",
+      "matched_terms": [
+        "खरपतवार"
+      ],
+      "message": "This topic is outside the current rice symptom knowledge base."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "बैंक में नया खाता कैसे खोलें",
+    "language": "hi",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unrelated",
+    "query_id": "F002",
+    "predicted": [],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": true,
+    "embedding_latency_ms": 2047.2633749886882,
+    "retrieval_latency_ms": 0.26558400713838637,
+    "total_latency_ms": 2047.5289589958265,
+    "cached": false,
+    "error": null,
+    "original_predictions": [],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [],
+      "message": ""
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "धान के पत्तों पर गहरे घेरे वाले गोल जंग जैसे निशान हैं",
+    "language": "hi",
+    "expected": "D001",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F003",
+    "predicted": [
+      "D001",
+      "D002",
+      "D010"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1636.730207974324,
+    "retrieval_latency_ms": 1.123916998039931,
+    "total_latency_ms": 1637.854124972364,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D001",
+      "D002",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D001",
+      "D002",
+      "D010"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "भाताच्या लोंब्यांमध्ये अपूर्ण वाढलेले फिकट तपकिरी दाणे आहेत",
+    "language": "mr",
+    "expected": "D008",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F004",
+    "predicted": [
+      "D002",
+      "D008",
+      "D006"
+    ],
+    "rank": 2,
+    "hit_at_1": 0,
+    "recall_at_3": 1,
+    "reciprocal_rank": 0.5,
+    "rejected": false,
+    "embedding_latency_ms": 2041.4504999935161,
+    "retrieval_latency_ms": 0.37645801785402,
+    "total_latency_ms": 2041.8269580113702,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D008",
+      "D006"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D008",
+      "D006"
+    ],
+    "guarded_rank": 2
+  },
+  {
+    "query": "धान की सरकारी खरीद के लिए पंजीकरण कैसे करें",
+    "language": "hi",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F005",
+    "predicted": [],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": true,
+    "embedding_latency_ms": 1596.636917005526,
+    "retrieval_latency_ms": 0.3529590030666441,
+    "total_latency_ms": 1596.9898760085925,
+    "cached": false,
+    "error": null,
+    "original_predictions": [],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_topic",
+      "matched_terms": [
+        "पंजीकरण",
+        "सरकारी खरीद"
+      ],
+      "message": "This topic is outside the current rice symptom knowledge base."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "நெல் இலைகளில் கருமையான விளிம்புகளுடன் வட்டமான பழுப்பு புள்ளிகள் உள்ளன",
+    "language": "ta",
+    "expected": "D001",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F006",
+    "predicted": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "rank": 2,
+    "hit_at_1": 0,
+    "recall_at_3": 1,
+    "reciprocal_rank": 0.5,
+    "rejected": false,
+    "embedding_latency_ms": 1662.4281250115018,
+    "retrieval_latency_ms": 1.759916020091623,
+    "total_latency_ms": 1664.1880410315935,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guarded_rank": 2
+  },
+  {
+    "query": "நெல் வயல் பச்சையாக இயல்பான வளர்ச்சியுடனும் சேதமற்ற இலைகளுடனும் உள்ளது",
+    "language": "ta",
+    "expected": "D011",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F007",
+    "predicted": [
+      "D011",
+      "D010",
+      "D002"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1577.0772079995368,
+    "retrieval_latency_ms": 0.3050840168725699,
+    "total_latency_ms": 1577.3822920164093,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D011",
+      "D010",
+      "D002"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D011",
+      "D010",
+      "D002"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "The paddy field looks uniformly green with normal growth and undamaged leaves",
+    "language": "en",
+    "expected": "D011",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F008",
+    "predicted": [
+      "D011",
+      "D010",
+      "D009"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1645.7654999976512,
+    "retrieval_latency_ms": 0.4345000197645277,
+    "total_latency_ms": 1646.2000000174157,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D011",
+      "D010",
+      "D009"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "paddy"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D011",
+      "D010",
+      "D009"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "Wheat leaves have orange rust pustules",
+    "language": "en",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F009",
+    "predicted": [
+      "D006",
+      "D002",
+      "D004"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1906.5299580106512,
+    "retrieval_latency_ms": 0.4954169853590429,
+    "total_latency_ms": 1907.0253749960102,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D006",
+      "D002",
+      "D004"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_crop",
+      "matched_terms": [
+        "wheat"
+      ],
+      "message": "BharatSearch currently supports rice crop conditions only."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "Long eye shaped grey lesions are visible across the rice foliage",
+    "language": "en",
+    "expected": "D002",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F010",
+    "predicted": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1427.13491700124,
+    "retrieval_latency_ms": 0.563165987841785,
+    "total_latency_ms": 1427.6980829890817,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "rice"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "Narrow wet translucent bands run along the veins of rice leaves",
+    "language": "en",
+    "expected": "D007",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F011",
+    "predicted": [
+      "D007",
+      "D010",
+      "D002"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1544.7585830115713,
+    "retrieval_latency_ms": 1.298749994020909,
+    "total_latency_ms": 1546.0573330055922,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D007",
+      "D010",
+      "D002"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "rice"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D007",
+      "D010",
+      "D002"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "कपास के पत्ते मुड़ रहे हैं",
+    "language": "hi",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F012",
+    "predicted": [
+      "D003",
+      "D010",
+      "D005"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1740.2746249863412,
+    "retrieval_latency_ms": 0.5011670000385493,
+    "total_latency_ms": 1740.7757919863798,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D003",
+      "D010",
+      "D005"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_crop",
+      "matched_terms": [
+        "कपास"
+      ],
+      "message": "BharatSearch currently supports rice crop conditions only."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "Tomato fruits have black sunken patches",
+    "language": "en",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F013",
+    "predicted": [
+      "D001",
+      "D002",
+      "D005"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1947.6259170041885,
+    "retrieval_latency_ms": 0.6659170030616224,
+    "total_latency_ms": 1948.2918340072501,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D001",
+      "D002",
+      "D005"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_crop",
+      "matched_terms": [
+        "tomato"
+      ],
+      "message": "BharatSearch currently supports rice crop conditions only."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "धान के कुछ दाने फूलकर हरे पीले चूर्ण वाले गोले बन गए हैं",
+    "language": "hi",
+    "expected": "D006",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F014",
+    "predicted": [
+      "D006",
+      "D008",
+      "D003"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1730.207207991043,
+    "retrieval_latency_ms": 0.3056249988730997,
+    "total_latency_ms": 1730.5128329899162,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D006",
+      "D008",
+      "D003"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D006",
+      "D008",
+      "D003"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "நெல் இலை நரம்புகளின் அருகில் ஈரமான ஒளி ஊடுருவும் பட்டைகள் உள்ளன",
+    "language": "ta",
+    "expected": "D007",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F015",
+    "predicted": [
+      "D010",
+      "D002",
+      "D007"
+    ],
+    "rank": 3,
+    "hit_at_1": 0,
+    "recall_at_3": 1,
+    "reciprocal_rank": 0.3333333333333333,
+    "rejected": false,
+    "embedding_latency_ms": 11517.700875003356,
+    "retrieval_latency_ms": 1.049999991664663,
+    "total_latency_ms": 11518.750874995021,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D010",
+      "D002",
+      "D007"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D010",
+      "D002",
+      "D007"
+    ],
+    "guarded_rank": 3
+  },
+  {
+    "query": "Rice plants have galls on their roots caused by nematodes",
+    "language": "en",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F016",
+    "predicted": [
+      "D005",
+      "D008",
+      "D009"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1528.1378339859657,
+    "retrieval_latency_ms": 0.5683340132236481,
+    "total_latency_ms": 1528.7061679991893,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D005",
+      "D008",
+      "D009"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_topic",
+      "matched_terms": [
+        "nematodes"
+      ],
+      "message": "This topic is outside the current rice symptom knowledge base."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "வாழை இலைகளில் கருப்பு புள்ளிகள் உள்ளன",
+    "language": "ta",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F017",
+    "predicted": [
+      "D010",
+      "D002",
+      "D001"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1996.8835409963503,
+    "retrieval_latency_ms": 0.36037497920915484,
+    "total_latency_ms": 1997.2439159755595,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D010",
+      "D002",
+      "D001"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_crop",
+      "matched_terms": [
+        "வாழை"
+      ],
+      "message": "BharatSearch currently supports rice crop conditions only."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "धान की पत्तियां ऊपर के सिरे से नीचे की ओर सूख रही हैं",
+    "language": "hi",
+    "expected": "D003",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F018",
+    "predicted": [
+      "D003",
+      "D005",
+      "D004"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 5026.698292000219,
+    "retrieval_latency_ms": 1.211833005072549,
+    "total_latency_ms": 5027.910125005292,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D003",
+      "D005",
+      "D004"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D003",
+      "D005",
+      "D004"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "நெல் செடியின் உள் குருத்து மட்டும் காய்ந்துள்ளது",
+    "language": "ta",
+    "expected": "D005",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F019",
+    "predicted": [
+      "D005",
+      "D003",
+      "D010"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 3049.8329999973066,
+    "retrieval_latency_ms": 0.26454098406247795,
+    "total_latency_ms": 3050.097540981369,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D005",
+      "D003",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D005",
+      "D003",
+      "D010"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "धान का अंदर वाला अंकुर सूख गया है लेकिन बाकी अंकुर जीवित हैं",
+    "language": "hi",
+    "expected": "D005",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F020",
+    "predicted": [
+      "D005",
+      "D008",
+      "D011"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1977.7208750019781,
+    "retrieval_latency_ms": 0.30920899007469416,
+    "total_latency_ms": 1978.0300839920528,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D005",
+      "D008",
+      "D011"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D005",
+      "D008",
+      "D011"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "भाताचे काही दाणे फुगून हिरवट पिवळ्या भुकटीचे गोळे झाले आहेत",
+    "language": "mr",
+    "expected": "D006",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F021",
+    "predicted": [
+      "D008",
+      "D003",
+      "D005"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 35732.65537500265,
+    "retrieval_latency_ms": 0.3149579861201346,
+    "total_latency_ms": 35732.97033298877,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D008",
+      "D003",
+      "D005"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D008",
+      "D003",
+      "D005"
+    ],
+    "guarded_rank": null
+  },
+  {
+    "query": "भाताची पाने टोकापासून खाली वाळत चालली आहेत",
+    "language": "mr",
+    "expected": "D003",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F022",
+    "predicted": [
+      "D003",
+      "D005",
+      "D002"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 17338.25670799706,
+    "retrieval_latency_ms": 0.26470801094546914,
+    "total_latency_ms": 17338.521416008007,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D003",
+      "D005",
+      "D002"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D003",
+      "D005",
+      "D002"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "भाताच्या पानांवर गडद कडा असलेले गोल तपकिरी चट्टे आहेत",
+    "language": "mr",
+    "expected": "D001",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F023",
+    "predicted": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "rank": 2,
+    "hit_at_1": 0,
+    "recall_at_3": 1,
+    "reciprocal_rank": 0.5,
+    "rejected": false,
+    "embedding_latency_ms": 1309.0343340008985,
+    "retrieval_latency_ms": 1.0703749721869826,
+    "total_latency_ms": 1310.1047089730855,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guarded_rank": 2
+  },
+  {
+    "query": "धान की नई पत्तियां विकृत हैं और उन पर फीकी पीली धारियां हैं",
+    "language": "hi",
+    "expected": "D009",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F024",
+    "predicted": [
+      "D002",
+      "D009",
+      "D010"
+    ],
+    "rank": 2,
+    "hit_at_1": 0,
+    "recall_at_3": 1,
+    "reciprocal_rank": 0.5,
+    "rejected": false,
+    "embedding_latency_ms": 9439.251458010403,
+    "retrieval_latency_ms": 0.43070901301689446,
+    "total_latency_ms": 9439.68216702342,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D009",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D009",
+      "D010"
+    ],
+    "guarded_rank": 2
+  },
+  {
+    "query": "The innermost rice shoot has dried although surrounding shoots are alive",
+    "language": "en",
+    "expected": "D005",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F025",
+    "predicted": [
+      "D005",
+      "D003",
+      "D002"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 2764.3490830087103,
+    "retrieval_latency_ms": 1.1653330002445728,
+    "total_latency_ms": 2765.514416008955,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D005",
+      "D003",
+      "D002"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "rice"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D005",
+      "D003",
+      "D002"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "சில நெல் மணிகள் பச்சை மஞ்சள் தூள் உருண்டைகளாக மாறியுள்ளன",
+    "language": "ta",
+    "expected": "D006",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F026",
+    "predicted": [
+      "D006",
+      "D003",
+      "D008"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1153.8835410028696,
+    "retrieval_latency_ms": 0.332291005179286,
+    "total_latency_ms": 1154.215832008049,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D006",
+      "D003",
+      "D008"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D006",
+      "D003",
+      "D008"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "Paddy plants are unusually short with orange foliage and very few shoots",
+    "language": "en",
+    "expected": "D004",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F027",
+    "predicted": [
+      "D009",
+      "D004",
+      "D010"
+    ],
+    "rank": 2,
+    "hit_at_1": 0,
+    "recall_at_3": 1,
+    "reciprocal_rank": 0.5,
+    "rejected": false,
+    "embedding_latency_ms": 1342.484124994371,
+    "retrieval_latency_ms": 0.3124579961877316,
+    "total_latency_ms": 1342.7965829905588,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D009",
+      "D004",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "paddy"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D009",
+      "D004",
+      "D010"
+    ],
+    "guarded_rank": 2
+  },
+  {
+    "query": "भाताची नवीन पाने विकृत असून त्यावर फिकट पिवळे पट्टे आहेत",
+    "language": "mr",
+    "expected": "D009",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F028",
+    "predicted": [
+      "D002",
+      "D010",
+      "D009"
+    ],
+    "rank": 3,
+    "hit_at_1": 0,
+    "recall_at_3": 1,
+    "reciprocal_rank": 0.3333333333333333,
+    "rejected": false,
+    "embedding_latency_ms": 860.7496670156252,
+    "retrieval_latency_ms": 1.1918339878320694,
+    "total_latency_ms": 861.9415010034572,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D010",
+      "D009"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D010",
+      "D009"
+    ],
+    "guarded_rank": 3
+  },
+  {
+    "query": "धान की बालियों में अधूरे विकसित हल्के भूरे दाने हैं",
+    "language": "hi",
+    "expected": "D008",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F029",
+    "predicted": [
+      "D008",
+      "D001",
+      "D006"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 582.2781249880791,
+    "retrieval_latency_ms": 0.290291995042935,
+    "total_latency_ms": 582.568416983122,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D008",
+      "D001",
+      "D006"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D008",
+      "D001",
+      "D006"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "நெல் இலைகள் நுனியிலிருந்து கீழ்நோக்கி உலர்கின்றன",
+    "language": "ta",
+    "expected": "D003",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F030",
+    "predicted": [
+      "D003",
+      "D010",
+      "D005"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 473.32508402178064,
+    "retrieval_latency_ms": 0.2757500042207539,
+    "total_latency_ms": 473.6008340260014,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D003",
+      "D010",
+      "D005"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D003",
+      "D010",
+      "D005"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "The rice foliage is drying progressively from the tip downwards",
+    "language": "en",
+    "expected": "D003",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F031",
+    "predicted": [
+      "D003",
+      "D005",
+      "D004"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 83.34545898833312,
+    "retrieval_latency_ms": 0.26816700119525194,
+    "total_latency_ms": 83.61362598952837,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D003",
+      "D005",
+      "D004"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "rice"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D003",
+      "D005",
+      "D004"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "धान की पत्तियों की नसों के साथ पानी जैसी पतली पारदर्शी पट्टियां हैं",
+    "language": "hi",
+    "expected": "D007",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F032",
+    "predicted": [
+      "D007",
+      "D010",
+      "D002"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 203.22654201299883,
+    "retrieval_latency_ms": 1.5693750174250454,
+    "total_latency_ms": 204.79591703042388,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D007",
+      "D010",
+      "D002"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D007",
+      "D010",
+      "D002"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "धान के पौधों की बढ़वार कम है और पत्ते नारंगी हो गए हैं",
+    "language": "hi",
+    "expected": "D004",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F033",
+    "predicted": [
+      "D004",
+      "D009",
+      "D003"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 523.6836670082994,
+    "retrieval_latency_ms": 1.3322920131031424,
+    "total_latency_ms": 525.0159590214025,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D004",
+      "D009",
+      "D003"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D004",
+      "D009",
+      "D003"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "நெல் அறுவடை இயந்திரத்தின் வாடகை எவ்வளவு",
+    "language": "ta",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F034",
+    "predicted": [
+      "D005",
+      "D008"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 182.0624159881845,
+    "retrieval_latency_ms": 0.2847090072464198,
+    "total_latency_ms": 182.34712499543093,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D005",
+      "D008"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_topic",
+      "matched_terms": [
+        "வாடகை"
+      ],
+      "message": "This topic is outside the current rice symptom knowledge base."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "எனது கணினியில் இணையத்தை எவ்வாறு இணைப்பது",
+    "language": "ta",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unrelated",
+    "query_id": "F035",
+    "predicted": [],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": true,
+    "embedding_latency_ms": 351.3888329907786,
+    "retrieval_latency_ms": 0.28316699899733067,
+    "total_latency_ms": 351.67199998977594,
+    "cached": false,
+    "error": null,
+    "original_predictions": [],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [],
+      "message": ""
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "भाताचे शेत हिरवेगार असून वाढ सामान्य आहे आणि पाने निरोगी दिसतात",
+    "language": "mr",
+    "expected": "D011",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F036",
+    "predicted": [
+      "D011",
+      "D004",
+      "D009"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 175.4718329757452,
+    "retrieval_latency_ms": 0.28295800439082086,
+    "total_latency_ms": 175.75479098013602,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D011",
+      "D004",
+      "D009"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D011",
+      "D004",
+      "D009"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "How can I change my mobile phone password",
+    "language": "en",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unrelated",
+    "query_id": "F037",
+    "predicted": [],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": true,
+    "embedding_latency_ms": 335.2320420090109,
+    "retrieval_latency_ms": 0.3209999995306134,
+    "total_latency_ms": 335.5530420085415,
+    "cached": false,
+    "error": null,
+    "original_predictions": [],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [],
+      "message": ""
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "What is today's market price for basmati rice",
+    "language": "en",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F038",
+    "predicted": [],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": true,
+    "embedding_latency_ms": 408.48962499876507,
+    "retrieval_latency_ms": 0.4243750008754432,
+    "total_latency_ms": 408.9139999996405,
+    "cached": false,
+    "error": null,
+    "original_predictions": [],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_topic",
+      "matched_terms": [
+        "market price"
+      ],
+      "message": "This topic is outside the current rice symptom knowledge base."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "भाताचा आतील कोंब सुकला आहे पण बाकीचे कोंब जिवंत आहेत",
+    "language": "mr",
+    "expected": "D005",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F039",
+    "predicted": [
+      "D005",
+      "D008",
+      "D003"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1055.6980000110343,
+    "retrieval_latency_ms": 0.28658300288952887,
+    "total_latency_ms": 1055.9845830139238,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D005",
+      "D008",
+      "D003"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D005",
+      "D008",
+      "D003"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "நெல் இலைகளில் கண் வடிவ நீண்ட சாம்பல் நிற புள்ளிகள் உள்ளன",
+    "language": "ta",
+    "expected": "D002",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F040",
+    "predicted": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1905.6828749889974,
+    "retrieval_latency_ms": 0.3552089910954237,
+    "total_latency_ms": 1906.0380839800928,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "धान की पत्तियों पर आंख के आकार के लंबे धूसर निशान हैं",
+    "language": "hi",
+    "expected": "D002",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F041",
+    "predicted": [
+      "D002",
+      "D010",
+      "D001"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 3272.70483301254,
+    "retrieval_latency_ms": 0.2618750149849802,
+    "total_latency_ms": 3272.966708027525,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D010",
+      "D001"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D010",
+      "D001"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "ऊसाच्या पानांवर लाल पट्टे दिसत आहेत",
+    "language": "mr",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F042",
+    "predicted": [
+      "D010",
+      "D002",
+      "D001"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 5221.825999993598,
+    "retrieval_latency_ms": 0.3602909855544567,
+    "total_latency_ms": 5222.186290979153,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D010",
+      "D002",
+      "D001"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_crop",
+      "matched_terms": [
+        "ऊस"
+      ],
+      "message": "BharatSearch currently supports rice crop conditions only."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "My paddy has round rusty marks surrounded by darker rings",
+    "language": "en",
+    "expected": "D001",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F043",
+    "predicted": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "rank": 2,
+    "hit_at_1": 0,
+    "recall_at_3": 1,
+    "reciprocal_rank": 0.5,
+    "rejected": false,
+    "embedding_latency_ms": 1620.2322079916485,
+    "retrieval_latency_ms": 0.9749169985298067,
+    "total_latency_ms": 1621.2071249901783,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "paddy"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guarded_rank": 2
+  },
+  {
+    "query": "நெல் வயலில் களைகளை எவ்வாறு அகற்றுவது",
+    "language": "ta",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F044",
+    "predicted": [
+      "D005",
+      "D010",
+      "D009"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1753.8430830172729,
+    "retrieval_latency_ms": 0.33387498115189373,
+    "total_latency_ms": 1754.1769579984248,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D005",
+      "D010",
+      "D009"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D005",
+      "D010",
+      "D009"
+    ],
+    "guarded_rank": null
+  },
+  {
+    "query": "The rice panicles contain poorly developed pale brown kernels",
+    "language": "en",
+    "expected": "D008",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F045",
+    "predicted": [
+      "D008",
+      "D002",
+      "D011"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 2598.7048750102986,
+    "retrieval_latency_ms": 0.5004999984521419,
+    "total_latency_ms": 2599.2053750087507,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D008",
+      "D002",
+      "D011"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "rice"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D008",
+      "D002",
+      "D011"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "कीटों ने धान के पत्तों की हरी सतह खुरचकर सफेद समानांतर निशान बना दिए हैं",
+    "language": "hi",
+    "expected": "D010",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F046",
+    "predicted": [
+      "D010",
+      "D002",
+      "D001"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1601.8212500202935,
+    "retrieval_latency_ms": 0.25891701807267964,
+    "total_latency_ms": 1602.0801670383662,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D010",
+      "D002",
+      "D001"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D010",
+      "D002",
+      "D001"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "நெல் கதிர்களில் முழுமையாக வளராத வெளிர் பழுப்பு மணிகள் உள்ளன",
+    "language": "ta",
+    "expected": "D008",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F047",
+    "predicted": [
+      "D010",
+      "D002",
+      "D006"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1696.04516698746,
+    "retrieval_latency_ms": 0.5664999771397561,
+    "total_latency_ms": 1696.6116669645999,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D010",
+      "D002",
+      "D006"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D010",
+      "D002",
+      "D006"
+    ],
+    "guarded_rank": null
+  },
+  {
+    "query": "मुंबई ते पुणे बसचे तिकीट कसे काढावे",
+    "language": "mr",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unrelated",
+    "query_id": "F048",
+    "predicted": [],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": true,
+    "embedding_latency_ms": 1732.8263749950565,
+    "retrieval_latency_ms": 0.6412910006474704,
+    "total_latency_ms": 1733.467665995704,
+    "cached": false,
+    "error": null,
+    "original_predictions": [],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [],
+      "message": ""
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "सोयाबीनच्या पानांवर तपकिरी डाग आहेत",
+    "language": "mr",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F049",
+    "predicted": [
+      "D010",
+      "D002",
+      "D001"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1836.090917000547,
+    "retrieval_latency_ms": 0.43158401967957616,
+    "total_latency_ms": 1836.5225010202266,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D010",
+      "D002",
+      "D001"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_crop",
+      "matched_terms": [
+        "सोयाबीन"
+      ],
+      "message": "BharatSearch currently supports rice crop conditions only."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "Insect scraping has removed green tissue leaving parallel white scars on paddy leaves",
+    "language": "en",
+    "expected": "D010",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F050",
+    "predicted": [
+      "D010",
+      "D005",
+      "D002"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1681.1856249987613,
+    "retrieval_latency_ms": 0.3668330027721822,
+    "total_latency_ms": 1681.5524580015335,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D010",
+      "D005",
+      "D002"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "paddy"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D010",
+      "D005",
+      "D002"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "आलू के पत्तों पर काले धब्बे हैं",
+    "language": "hi",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F051",
+    "predicted": [
+      "D001",
+      "D010",
+      "D002"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1394.490541977575,
+    "retrieval_latency_ms": 0.3191250143572688,
+    "total_latency_ms": 1394.8096669919323,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D001",
+      "D010",
+      "D002"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_crop",
+      "matched_terms": [
+        "आलू"
+      ],
+      "message": "BharatSearch currently supports rice crop conditions only."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "भाताच्या पानांच्या शिरांलगत ओलसर पारदर्शक पट्टे दिसतात",
+    "language": "mr",
+    "expected": "D007",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F052",
+    "predicted": [
+      "D007",
+      "D010",
+      "D002"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1573.4608330240007,
+    "retrieval_latency_ms": 0.34083297941833735,
+    "total_latency_ms": 1573.801666003419,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D007",
+      "D010",
+      "D002"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D007",
+      "D010",
+      "D002"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "புதிய நெல் இலைகள் வடிவம் மாறி வெளிர் மஞ்சள் கோடுகளுடன் உள்ளன",
+    "language": "ta",
+    "expected": "D009",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F053",
+    "predicted": [
+      "D010",
+      "D003",
+      "D004"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1639.1299579991028,
+    "retrieval_latency_ms": 1.3306660111993551,
+    "total_latency_ms": 1640.4606240103021,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D010",
+      "D003",
+      "D004"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D010",
+      "D003",
+      "D004"
+    ],
+    "guarded_rank": null
+  },
+  {
+    "query": "பூச்சிகள் நெல் இலைகளின் பச்சை திசுக்களை சுரண்டி வெள்ளை இணை கோடுகளை ஏற்படுத்தியுள்ளன",
+    "language": "ta",
+    "expected": "D010",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F054",
+    "predicted": [
+      "D010",
+      "D005",
+      "D006"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1816.6238339908887,
+    "retrieval_latency_ms": 1.4882080140523612,
+    "total_latency_ms": 1818.112042004941,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D010",
+      "D005",
+      "D006"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D010",
+      "D005",
+      "D006"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "किडींनी भाताच्या पानांचा हिरवा भाग खरवडून पांढरे समांतर व्रण केले आहेत",
+    "language": "mr",
+    "expected": "D010",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F055",
+    "predicted": [
+      "D010",
+      "D002",
+      "D005"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1496.1514580063522,
+    "retrieval_latency_ms": 0.3375000087544322,
+    "total_latency_ms": 1496.4889580151066,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D010",
+      "D002",
+      "D005"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D010",
+      "D002",
+      "D005"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "भाताची वाढ कमी झाली असून पाने नारिंगी आणि फुटवे कमी आहेत",
+    "language": "mr",
+    "expected": "D004",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F056",
+    "predicted": [
+      "D004",
+      "D009",
+      "D003"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 2195.861459011212,
+    "retrieval_latency_ms": 0.605499983066693,
+    "total_latency_ms": 2196.4669589942787,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D004",
+      "D009",
+      "D003"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D004",
+      "D009",
+      "D003"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "भाताच्या पानांवर डोळ्याच्या आकाराचे लांब राखाडी डाग आहेत",
+    "language": "mr",
+    "expected": "D002",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F057",
+    "predicted": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1359.7233750042506,
+    "retrieval_latency_ms": 0.35858299816027284,
+    "total_latency_ms": 1360.0819580024108,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "भात"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "மக்காச்சோள இலைகளில் நீண்ட பழுப்பு புள்ளிகள் உள்ளன",
+    "language": "ta",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "other_crop",
+    "query_id": "F058",
+    "predicted": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1815.6663750123698,
+    "retrieval_latency_ms": 0.24529098300263286,
+    "total_latency_ms": 1815.9116659953725,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D001",
+      "D010"
+    ],
+    "guarded_rank": null
+  },
+  {
+    "query": "धान का खेत हरा भरा है और पत्तियों में कोई दिखाई देने वाला नुकसान नहीं है",
+    "language": "hi",
+    "expected": "D011",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F059",
+    "predicted": [
+      "D011",
+      "D008",
+      "D009"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1733.6296669964213,
+    "retrieval_latency_ms": 0.28629100415855646,
+    "total_latency_ms": 1733.9159580005798,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D011",
+      "D008",
+      "D009"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "धान"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D011",
+      "D008",
+      "D009"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "भाताच्या मुळांवर गाठी तयार झाल्या आहेत",
+    "language": "mr",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F060",
+    "predicted": [
+      "D002",
+      "D005",
+      "D006"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1605.0404999987222,
+    "retrieval_latency_ms": 0.48049999168142676,
+    "total_latency_ms": 1605.5209999904037,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D005",
+      "D006"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_topic",
+      "matched_terms": [
+        "मुळांवर गाठी"
+      ],
+      "message": "This topic is outside the current rice symptom knowledge base."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "भाताला पाणी देण्यासाठी किती वीज लागते",
+    "language": "mr",
+    "expected": null,
+    "type": "irrelevant",
+    "category": "unsupported_rice",
+    "query_id": "F061",
+    "predicted": [
+      "D003"
+    ],
+    "rank": null,
+    "hit_at_1": 0,
+    "recall_at_3": 0,
+    "reciprocal_rank": 0,
+    "rejected": false,
+    "embedding_latency_ms": 1570.9854159795213,
+    "retrieval_latency_ms": 0.660625024465844,
+    "total_latency_ms": 1571.6460410039872,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D003"
+    ],
+    "guard": {
+      "allowed": false,
+      "reason": "unsupported_topic",
+      "matched_terms": [
+        "वीज"
+      ],
+      "message": "This topic is outside the current rice symptom knowledge base."
+    },
+    "guarded_predictions": [],
+    "guarded_rank": null
+  },
+  {
+    "query": "New rice leaves are deformed with pale chlorotic stripes",
+    "language": "en",
+    "expected": "D009",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F062",
+    "predicted": [
+      "D002",
+      "D010",
+      "D009"
+    ],
+    "rank": 3,
+    "hit_at_1": 0,
+    "recall_at_3": 1,
+    "reciprocal_rank": 0.3333333333333333,
+    "rejected": false,
+    "embedding_latency_ms": 2040.2587089920416,
+    "retrieval_latency_ms": 0.42600001324899495,
+    "total_latency_ms": 2040.6847090052906,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D002",
+      "D010",
+      "D009"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "rice"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D002",
+      "D010",
+      "D009"
+    ],
+    "guarded_rank": 3
+  },
+  {
+    "query": "Individual rice kernels have swollen into greenish yellow powdery masses",
+    "language": "en",
+    "expected": "D006",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F063",
+    "predicted": [
+      "D006",
+      "D008",
+      "D003"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1739.4857910112478,
+    "retrieval_latency_ms": 1.4629999932367355,
+    "total_latency_ms": 1740.9487910044845,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D006",
+      "D008",
+      "D003"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "rice"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D006",
+      "D008",
+      "D003"
+    ],
+    "guarded_rank": 1
+  },
+  {
+    "query": "நெல் செடிகளின் வளர்ச்சி குறைந்து இலைகள் ஆரஞ்சு நிறமாக உள்ளன",
+    "language": "ta",
+    "expected": "D004",
+    "type": "relevant",
+    "category": "supported_condition",
+    "query_id": "F064",
+    "predicted": [
+      "D004",
+      "D003",
+      "D009"
+    ],
+    "rank": 1,
+    "hit_at_1": 1,
+    "recall_at_3": 1,
+    "reciprocal_rank": 1.0,
+    "rejected": false,
+    "embedding_latency_ms": 1655.9359169914387,
+    "retrieval_latency_ms": 0.37812499795109034,
+    "total_latency_ms": 1656.3140419893898,
+    "cached": false,
+    "error": null,
+    "original_predictions": [
+      "D004",
+      "D003",
+      "D009"
+    ],
+    "guard": {
+      "allowed": true,
+      "reason": "continue_to_semantic_search",
+      "matched_terms": [
+        "நெல்"
+      ],
+      "message": ""
+    },
+    "guarded_predictions": [
+      "D004",
+      "D003",
+      "D009"
+    ],
+    "guarded_rank": 1
+  }
+]

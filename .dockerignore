@@ -1,0 +1,19 @@
+.git
+.venv
+.env
+.env.*
+!.env.example
+**/__pycache__
+**/*.pyc
+**/.DS_Store
+.pytest_cache
+backups
+data/raw
+evaluation/query_vector_cache
+evaluation/final_vector_cache
+*.log
+.vscode
+.idea
+
+# Reference photographs pending redistribution clearance
+frontend/assets/images/**/*.jpg

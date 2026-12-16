@@ -1,0 +1,26 @@
+{
+  "benchmark": "posthoc_domain_guard_analysis",
+  "total_queries": 64,
+  "hit_at_1": 0.7272727272727273,
+  "recall_at_3": 0.9318181818181818,
+  "mrr_at_3": 0.8181818181818182,
+  "rejection_accuracy": 0.9,
+  "false_rejection_rate": 0.0,
+  "guard_blocked_queries": 14,
+  "errors": 0,
+  "additional_api_calls": 0,
+  "categories": {
+    "unsupported_rice": {
+      "total": 8,
+      "rejected": 7
+    },
+    "unrelated": {
+      "total": 4,
+      "rejected": 4
+    },
+    "other_crop": {
+      "total": 8,
+      "rejected": 7
+    }
+  }
+}

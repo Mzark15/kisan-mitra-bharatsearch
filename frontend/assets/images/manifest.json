@@ -1,0 +1,232 @@
+{
+  "bacterial_leaf_blight": [
+    {
+      "image": "assets/images/bacterial_leaf_blight/sample_1.jpg",
+      "original_file": "107021.jpg",
+      "category": "bacterial_leaf_blight",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/bacterial_leaf_blight/sample_2.jpg",
+      "original_file": "101473.jpg",
+      "category": "bacterial_leaf_blight",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/bacterial_leaf_blight/sample_3.jpg",
+      "original_file": "100365.jpg",
+      "category": "bacterial_leaf_blight",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    }
+  ],
+  "bacterial_leaf_streak": [
+    {
+      "image": "assets/images/bacterial_leaf_streak/sample_1.jpg",
+      "original_file": "110366.jpg",
+      "category": "bacterial_leaf_streak",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/bacterial_leaf_streak/sample_2.jpg",
+      "original_file": "103845.jpg",
+      "category": "bacterial_leaf_streak",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/bacterial_leaf_streak/sample_3.jpg",
+      "original_file": "103600.jpg",
+      "category": "bacterial_leaf_streak",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    }
+  ],
+  "bacterial_panicle_blight": [
+    {
+      "image": "assets/images/bacterial_panicle_blight/sample_1.jpg",
+      "original_file": "103522.jpg",
+      "category": "bacterial_panicle_blight",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/bacterial_panicle_blight/sample_2.jpg",
+      "original_file": "102135.jpg",
+      "category": "bacterial_panicle_blight",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/bacterial_panicle_blight/sample_3.jpg",
+      "original_file": "101645.jpg",
+      "category": "bacterial_panicle_blight",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    }
+  ],
+  "blast": [
+    {
+      "image": "assets/images/blast/sample_1.jpg",
+      "original_file": "108380.jpg",
+      "category": "blast",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/blast/sample_2.jpg",
+      "original_file": "109225.jpg",
+      "category": "blast",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/blast/sample_3.jpg",
+      "original_file": "106604.jpg",
+      "category": "blast",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    }
+  ],
+  "brown_spot": [
+    {
+      "image": "assets/images/brown_spot/sample_1.jpg",
+      "original_file": "100892.jpg",
+      "category": "brown_spot",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/brown_spot/sample_2.jpg",
+      "original_file": "106497.jpg",
+      "category": "brown_spot",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/brown_spot/sample_3.jpg",
+      "original_file": "104642.jpg",
+      "category": "brown_spot",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    }
+  ],
+  "dead_heart": [
+    {
+      "image": "assets/images/dead_heart/sample_1.jpg",
+      "original_file": "100551.jpg",
+      "category": "dead_heart",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/dead_heart/sample_2.jpg",
+      "original_file": "100477.jpg",
+      "category": "dead_heart",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/dead_heart/sample_3.jpg",
+      "original_file": "101500.jpg",
+      "category": "dead_heart",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    }
+  ],
+  "downy_mildew": [
+    {
+      "image": "assets/images/downy_mildew/sample_1.jpg",
+      "original_file": "103312.jpg",
+      "category": "downy_mildew",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/downy_mildew/sample_2.jpg",
+      "original_file": "103542.jpg",
+      "category": "downy_mildew",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/downy_mildew/sample_3.jpg",
+      "original_file": "108431.jpg",
+      "category": "downy_mildew",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    }
+  ],
+  "hispa": [
+    {
+      "image": "assets/images/hispa/sample_1.jpg",
+      "original_file": "108064.jpg",
+      "category": "hispa",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/hispa/sample_2.jpg",
+      "original_file": "100437.jpg",
+      "category": "hispa",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/hispa/sample_3.jpg",
+      "original_file": "107556.jpg",
+      "category": "hispa",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    }
+  ],
+  "normal": [
+    {
+      "image": "assets/images/normal/sample_1.jpg",
+      "original_file": "102444.jpg",
+      "category": "normal",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/normal/sample_2.jpg",
+      "original_file": "108630.jpg",
+      "category": "normal",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/normal/sample_3.jpg",
+      "original_file": "107813.jpg",
+      "category": "normal",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    }
+  ],
+  "tungro": [
+    {
+      "image": "assets/images/tungro/sample_1.jpg",
+      "original_file": "108060.jpg",
+      "category": "tungro",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/tungro/sample_2.jpg",
+      "original_file": "104422.jpg",
+      "category": "tungro",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    },
+    {
+      "image": "assets/images/tungro/sample_3.jpg",
+      "original_file": "108651.jpg",
+      "category": "tungro",
+      "source": "Kaggle Paddy Disease Classification",
+      "review_status": "pending"
+    }
+  ]
+}

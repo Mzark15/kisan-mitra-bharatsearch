@@ -1,0 +1,92 @@
+[
+  {
+    "threshold": 0.55,
+    "hit_at_1": 0.7272727272727273,
+    "recall_at_3": 0.9431818181818182,
+    "mrr_at_3": 0.8257575757575757,
+    "rejection_accuracy": 0.95,
+    "false_rejection_rate": 0.0,
+    "hispa_errors": 11
+  },
+  {
+    "threshold": 0.56,
+    "hit_at_1": 0.7272727272727273,
+    "recall_at_3": 0.9431818181818182,
+    "mrr_at_3": 0.8257575757575757,
+    "rejection_accuracy": 0.95,
+    "false_rejection_rate": 0.0,
+    "hispa_errors": 11
+  },
+  {
+    "threshold": 0.57,
+    "hit_at_1": 0.7272727272727273,
+    "recall_at_3": 0.9431818181818182,
+    "mrr_at_3": 0.8257575757575757,
+    "rejection_accuracy": 1.0,
+    "false_rejection_rate": 0.0,
+    "hispa_errors": 11
+  },
+  {
+    "threshold": 0.58,
+    "hit_at_1": 0.7272727272727273,
+    "recall_at_3": 0.9431818181818182,
+    "mrr_at_3": 0.8257575757575757,
+    "rejection_accuracy": 1.0,
+    "false_rejection_rate": 0.0,
+    "hispa_errors": 11
+  },
+  {
+    "threshold": 0.59,
+    "hit_at_1": 0.7272727272727273,
+    "recall_at_3": 0.9431818181818182,
+    "mrr_at_3": 0.8257575757575757,
+    "rejection_accuracy": 1.0,
+    "false_rejection_rate": 0.0,
+    "hispa_errors": 11
+  },
+  {
+    "threshold": 0.6,
+    "hit_at_1": 0.7272727272727273,
+    "recall_at_3": 0.9431818181818182,
+    "mrr_at_3": 0.8257575757575757,
+    "rejection_accuracy": 1.0,
+    "false_rejection_rate": 0.0,
+    "hispa_errors": 11
+  },
+  {
+    "threshold": 0.62,
+    "hit_at_1": 0.7272727272727273,
+    "recall_at_3": 0.9431818181818182,
+    "mrr_at_3": 0.8257575757575757,
+    "rejection_accuracy": 1.0,
+    "false_rejection_rate": 0.0,
+    "hispa_errors": 11
+  },
+  {
+    "threshold": 0.65,
+    "hit_at_1": 0.7272727272727273,
+    "recall_at_3": 0.9431818181818182,
+    "mrr_at_3": 0.8257575757575757,
+    "rejection_accuracy": 1.0,
+    "false_rejection_rate": 0.0,
+    "hispa_errors": 11
+  },
+  {
+    "threshold": 0.68,
+    "hit_at_1": 0.7272727272727273,
+    "recall_at_3": 0.9431818181818182,
+    "mrr_at_3": 0.8257575757575757,
+    "rejection_accuracy": 1.0,
+    "false_rejection_rate": 0.0,
+    "hispa_errors": 11
+  },
+  {
+    "threshold": 0.7,
+    "hit_at_1": 0.7272727272727273,
+    "recall_at_3": 0.9431818181818182,
+    "mrr_at_3": 0.8257575757575757,
+    "rejection_accuracy": 1.0,
+    "false_rejection_rate": 0.0,
+    "hispa_errors": 11
+  }
+]

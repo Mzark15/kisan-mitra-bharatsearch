@@ -1,0 +1,25 @@
+[
+  {"language":"en","query":"Round rusty marks appearing on paddy foliage","expected":"D001"},
+  {"language":"en","query":"Long pointed patches with ash coloured centres","expected":"D002"},
+  {"language":"en","query":"Leaves drying from their edges and tips","expected":"D003"},
+  {"language":"en","query":"Orange foliage and poor plant growth","expected":"D004"},
+  {"language":"en","query":"Middle shoot of the paddy plant has died","expected":"D005"},
+
+  {"language":"hi","query":"धान के पत्तों पर गोल भूरे निशान हैं","expected":"D001"},
+  {"language":"hi","query":"पत्तों पर लंबे नुकीले धब्बे दिखाई देते हैं","expected":"D002"},
+  {"language":"hi","query":"धान के पत्तों के किनारे सूख रहे हैं","expected":"D003"},
+  {"language":"hi","query":"पौधे छोटे रह गए हैं और पत्ते नारंगी हो रहे हैं","expected":"D004"},
+  {"language":"hi","query":"धान का बीच वाला तना सूख गया है","expected":"D005"},
+
+  {"language":"mr","query":"भाताच्या पानांवर गोल तपकिरी डाग आहेत","expected":"D001"},
+  {"language":"mr","query":"पानांवर लांबट टोकदार डाग दिसत आहेत","expected":"D002"},
+  {"language":"mr","query":"भाताच्या पानांच्या कडा वाळत आहेत","expected":"D003"},
+  {"language":"mr","query":"भाताची वाढ खुंटली असून पाने नारिंगी झाली आहेत","expected":"D004"},
+  {"language":"mr","query":"भाताचा मधला कोंब वाळून गेला आहे","expected":"D005"},
+
+  {"language":"ta","query":"நெல் இலைகளில் வட்டமான பழுப்பு புள்ளிகள் உள்ளன","expected":"D001"},
+  {"language":"ta","query":"இலைகளில் நீண்ட கூர்மையான புள்ளிகள் உள்ளன","expected":"D002"},
+  {"language":"ta","query":"நெல் இலைகளின் விளிம்புகள் உலர்கின்றன","expected":"D003"},
+  {"language":"ta","query":"நெல் செடிகளின் வளர்ச்சி குறைந்து இலைகள் ஆரஞ்சு நிறமாகின்றன","expected":"D004"},
+  {"language":"ta","query":"நெல் செடியின் நடுத்தண்டு உலர்ந்து விட்டது","expected":"D005"}
+]

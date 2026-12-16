@@ -1,0 +1,190 @@
+{
+  "D001": {
+    "cause": "Fungal infection. Nutrient deficiency and prolonged leaf wetness can favour disease development.",
+    "prevention": [
+      "Use resistant rice varieties where available.",
+      "Monitor soil fertility and maintain balanced nutrition."
+    ],
+    "management": [
+      "Consult an agricultural extension officer about soil nutrient correction.",
+      "Check whether lesions are circular or oval to distinguish them from rice blast."
+    ],
+    "sources": [
+      {
+        "title": "IRRI - Brown Spot",
+        "url": "https://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/brown-spot"
+      }
+    ],
+    "expert_review": "pending"
+  },
+  "D002": {
+    "cause": "Fungal infection affecting rice leaves, nodes and panicle necks.",
+    "prevention": [
+      "Select locally recommended tolerant varieties.",
+      "Avoid excessive nitrogen fertilizer."
+    ],
+    "management": [
+      "Inspect leaves for elongated lesions with pointed ends.",
+      "Consult an agricultural specialist if symptoms spread."
+    ],
+    "sources": [
+      {
+        "title": "TNAU - Paddy Nursery Management",
+        "url": "https://www.agritech.tnau.ac.in/expert_system/paddy/nurserymgmt.html"
+      }
+    ],
+    "expert_review": "pending"
+  },
+  "D003": {
+    "cause": "Xanthomonas oryzae pv. oryzae bacterial infection.",
+    "prevention": [
+      "Monitor fields regularly for early symptoms."
+    ],
+    "management": [
+      "Inspect leaf tips and margins for yellowing and water-soaked streaks.",
+      "Seek locally appropriate integrated disease management guidance."
+    ],
+    "sources": [
+      {
+        "title": "ICAR-NIBSM - Bacterial Blight Advisory",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2305956&lang=2&reg=48"
+      }
+    ],
+    "expert_review": "pending"
+  },
+  "D004": {
+    "cause": "Rice tungro viruses transmitted by leafhoppers.",
+    "prevention": [
+      "Use locally recommended resistant varieties.",
+      "Monitor leafhopper populations."
+    ],
+    "management": [
+      "Inspect affected plants for yellow-orange leaves and reduced growth.",
+      "Consult an agricultural extension officer."
+    ],
+    "sources": [
+      {
+        "title": "IRRI - Rice Diseases",
+        "url": "https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases/diseases"
+      },
+      {
+        "title": "TNAU - Rice Crop Protection",
+        "url": "https://www.agritech.tnau.ac.in/expert_system/paddy/cpdiseases.html"
+      }
+    ],
+    "expert_review": "pending"
+  },
+  "D005": {
+    "cause": "Stem borer larvae feeding inside rice stems.",
+    "prevention": [
+      "Inspect fields regularly for insect damage.",
+      "Follow locally recommended integrated pest management practices."
+    ],
+    "management": [
+      "Check drying central shoots for signs of stem borer damage.",
+      "Seek expert advice before applying insecticides."
+    ],
+    "sources": [
+      {
+        "title": "IRRI - Safeguarding Plant Health",
+        "url": "https://ricetoday.irri.org/wp-content/uploads/2025/05/Safeguarding-Plant-Health-for-Sustainable-Rice-V2.pdf"
+      }
+    ],
+    "expert_review": "pending"
+  },
+  "D006": {
+    "cause": "Fungal infection affecting developing rice grains.",
+    "prevention": [
+      "Monitor the crop during flowering.",
+      "Follow locally recommended crop nutrition practices."
+    ],
+    "management": [
+      "Inspect panicles for abnormal fungal balls.",
+      "Consult a plant health specialist."
+    ],
+    "sources": [
+      {
+        "title": "IRRI - Rice Diseases",
+        "url": "https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases/diseases"
+      },
+      {
+        "title": "TNAU - Rice Crop Protection",
+        "url": "https://www.agritech.tnau.ac.in/expert_system/paddy/cpdiseases.html"
+      }
+    ],
+    "expert_review": "pending"
+  },
+  "D007": {
+    "cause": "Bacterial infection affecting rice leaf tissue.",
+    "prevention": [
+      "Use healthy planting material.",
+      "Monitor fields for early symptoms."
+    ],
+    "management": [
+      "Inspect narrow streaks between leaf veins.",
+      "Seek confirmation from an agricultural specialist."
+    ],
+    "sources": [
+      {
+        "title": "IRRI - Rice Diseases",
+        "url": "https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases/diseases"
+      },
+      {
+        "title": "TNAU - Rice Crop Protection",
+        "url": "https://www.agritech.tnau.ac.in/expert_system/paddy/cpdiseases.html"
+      }
+    ],
+    "expert_review": "pending"
+  },
+  "D008": {
+    "cause": "Possible bacterial infection affecting developing rice grains.",
+    "prevention": [
+      "Monitor crop health during flowering."
+    ],
+    "management": [
+      "Seek expert confirmation because grain discoloration has multiple possible causes."
+    ],
+    "sources": [],
+    "status": "pending_review",
+    "expert_review": "pending"
+  },
+  "D009": {
+    "cause": "Possible oomycete infection. Confirmation is required.",
+    "prevention": [
+      "Monitor abnormal leaf development."
+    ],
+    "management": [
+      "Consult a plant pathology specialist."
+    ],
+    "sources": [],
+    "status": "pending_review",
+    "expert_review": "pending"
+  },
+  "D010": {
+    "cause": "Feeding damage associated with rice hispa insects.",
+    "prevention": [
+      "Monitor leaves regularly for insect damage."
+    ],
+    "management": [
+      "Inspect leaves for scraping damage.",
+      "Seek locally appropriate pest management advice."
+    ],
+    "sources": [],
+    "status": "pending_review",
+    "expert_review": "pending"
+  },
+  "D011": {
+    "cause": "No obvious abnormal symptoms in the reference description.",
+    "prevention": [
+      "Maintain balanced crop nutrition.",
+      "Monitor crop health regularly."
+    ],
+    "management": [
+      "Continue routine crop monitoring.",
+      "Absence of visible symptoms does not guarantee disease-free plants."
+    ],
+    "sources": [],
+    "status": "reference_only",
+    "expert_review": "pending"
+  }
+}
